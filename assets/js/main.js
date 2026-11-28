@@ -8,18 +8,25 @@ window.addEventListener('scroll', () => {
 const hamburger = document.getElementById('hamburger');
 const navLinks = document.getElementById('navLinks');
 const menuIcon = document.getElementById('menuIcon');
-hamburger.addEventListener('click', () => {
-  const open = navLinks.classList.toggle('open');
+function setMenu(open) {
+  if (open) document.documentElement.style.setProperty('--menu-top', Math.round(navbar.getBoundingClientRect().bottom + 8) + 'px');
+  navLinks.classList.toggle('open', open);
+  document.body.classList.toggle('menu-open', open);
   menuIcon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
-  document.body.style.overflow = open ? 'hidden' : '';
+  hamburger.setAttribute('aria-expanded', open);
+  hamburger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+}
+hamburger.setAttribute('aria-label', 'Abrir menu');
+hamburger.addEventListener('click', e => {
+  e.stopPropagation();
+  setMenu(!navLinks.classList.contains('open'));
 });
-navLinks.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    menuIcon.className = 'fa-solid fa-bars';
-    document.body.style.overflow = '';
-  });
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+document.addEventListener('click', e => {
+  if (navLinks.classList.contains('open') && !navLinks.contains(e.target)) setMenu(false);
 });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+window.addEventListener('resize', () => { if (window.innerWidth > 768) setMenu(false); });
 
 // Tabs
 document.querySelectorAll('.tab-btn').forEach(btn => {

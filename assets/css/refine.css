@@ -681,3 +681,51 @@ html body .rm-repair-wa i{color:#25D366!important}
   html body .rm-repair-card{padding:14px!important}
   html body .rm-repair-wa{font-size:12.5px!important;white-space:nowrap;padding:8px 10px!important;justify-content:center}
 }
+
+/* ---------- Menu do celular: cartão translúcido ---------- */
+@media (max-width:768px){
+  html body .hamburger{
+    position:relative;z-index:1002;width:40px;height:40px;display:grid!important;place-items:center;
+    border-radius:10px;border:1px solid transparent;background:transparent;color:var(--r-text)!important;
+    font-size:1.1rem!important;padding:0!important;transition:background .2s,border-color .2s;
+  }
+  html body.menu-open .hamburger{background:rgba(255,255,255,.08);border-color:var(--r-line-2)}
+
+  /* O desfoque da barra prenderia o painel dentro dela; com o menu aberto, a barra fica sólida */
+  html body.menu-open .navbar{
+    backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+    background:var(--r-ink-1)!important;border-bottom:1px solid var(--r-line)!important;
+  }
+
+  html body .nav-links.open{
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;
+    position:fixed!important;top:var(--menu-top,72px)!important;left:12px!important;right:12px!important;bottom:auto!important;
+    gap:2px!important;padding:8px!important;margin:0!important;z-index:1001!important;
+    background:color-mix(in oklab,var(--r-ink-1) 72%,transparent)!important;
+    backdrop-filter:blur(22px) saturate(1.5)!important;-webkit-backdrop-filter:blur(22px) saturate(1.5)!important;
+    border:1px solid var(--r-line-2)!important;border-radius:18px!important;
+    box-shadow:0 24px 60px -20px rgba(0,0,0,.7)!important;
+    animation:r-menu-in .22s cubic-bezier(.2,.8,.2,1) both;
+  }
+  html body .nav-links.open li{width:100%;list-style:none}
+  html body .nav-links.open a{
+    display:flex!important;align-items:center;justify-content:space-between;width:100%;
+    padding:14px 16px!important;border-radius:12px!important;
+    font-size:16px!important;font-weight:400!important;letter-spacing:0!important;color:var(--r-text)!important;
+  }
+  html body .nav-links.open a::after{content:"›";font-size:20px;line-height:1;color:var(--r-faint)}
+  html body .nav-links.open a:active,html body .nav-links.open a:hover{background:rgba(255,255,255,.06)!important}
+  html body .nav-links.open li + li a{border-top:0}
+
+  html body.menu-open{overflow:hidden!important}
+  html body.menu-open::after{
+    content:"";position:fixed;inset:0;z-index:899;
+    background:rgba(8,9,12,.45);
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+    animation:r-fade-in .2s ease both;
+  }
+}
+@keyframes r-menu-in{from{opacity:0;transform:translateY(-8px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes r-fade-in{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){html body .nav-links.open,html body.menu-open::after{animation:none}}
+html body.menu-open .wa-wrap{opacity:0;pointer-events:none;transition:opacity .2s}
