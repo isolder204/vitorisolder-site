@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="lg">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Troca de Bateria do iPhone: Tudo Que Você Precisa Saber | Vitor iSolder</title>
+  <link rel="stylesheet" href="../assets/css/style.css?v=25" />
   <style>
 :root{--y:#FFD500}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -136,9 +137,63 @@ body{background:#202020;color:#fff;font-family:'Inter',system-ui,sans-serif;
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/refine.css?v=7" />
+  <link rel="stylesheet" href="../assets/css/refine.css?v=15" />
+  <link rel="stylesheet" href="../assets/css/glass.css?v=3" />
+  <style>
+.logo-img{height:90px;width:auto;display:block;mix-blend-mode:screen;filter:brightness(1.15)}
+.logo-img-footer{height:120px}
+.navbar{padding:8px 0!important;background:#202020!important}
+.navbar.scrolled{padding:4px 0!important;background:rgba(32,32,32,0.96)!important;backdrop-filter:blur(16px)}
+@media(max-width:768px){
+  .nav-links,.nav-ctas{display:none!important}
+  .hamburger{display:block!important}
+  .nav-links.open{display:flex!important;flex-direction:column;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(32,32,32,0.98);align-items:center;justify-content:center;gap:40px;z-index:800}
+}
+.footer{background:#0e0e0e;border-top:1px solid rgba(255,255,255,0.07);padding:60px 0 0}
+.footer-inner{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:56px;margin-bottom:48px;align-items:start}
+.footer-brand .logo{margin-bottom:14px;display:inline-flex}
+.footer-brand>p{font-size:.84rem;color:rgba(255,255,255,0.45);line-height:1.75;max-width:300px;margin-bottom:0}
+.footer-social{display:flex;gap:10px;margin-top:20px}
+.footer-social a{width:38px;height:38px;border-radius:9px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;font-size:.95rem;color:rgba(255,255,255,0.6);transition:.2s;text-decoration:none}
+.footer-social a:hover{background:rgba(255,224,0,0.1);border-color:rgba(255,224,0,0.25);color:#FFE000}
+.footer-col h6{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:18px}
+.footer-col ul{display:flex;flex-direction:column;gap:10px;list-style:none;padding:0;margin:0}
+.footer-col a{font-size:.85rem;color:rgba(255,255,255,0.5);transition:color .2s;text-decoration:none}
+.footer-col a:hover{color:#FFE000}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.06);padding:20px 0}
+.footer-bottom-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.footer-bottom p{font-size:.75rem;color:rgba(255,255,255,0.35);margin:0}
+.footer-legal{display:flex;gap:20px;justify-content:center;padding:10px 0;margin-top:10px;border-top:1px solid rgba(255,255,255,.06)}
+.footer-legal a{font-size:.72rem;color:#a3a3a3;text-decoration:none;transition:color .2s}
+.footer-legal a:hover{color:#FFD500}
+@media(max-width:600px){.footer-inner{grid-template-columns:1fr}}
+.breadcrumb{padding-top:124px!important}
+@media(max-width:768px){.breadcrumb{padding-top:100px!important}}
+  </style>
 </head>
 <body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-wrap">
+      <a href="../index.html" class="logo">
+        <img src="../assets/img/logo-icon.png" alt="Vitor iSolder" class="logo-img" />
+      </a>
+            <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html#reparos">Reparos</a></li>
+        <li><a href="../corporativo.html">Para Empresas</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../index.html#historia">Sobre nós</a></li>
+        <li><a href="../index.html#contato">Contato</a></li>
+      </ul>
+      <div class="nav-ctas">
+        <a href="https://wa.me/5521960147576?text=Olá!%20Gostaria%20de%20um%20orçamento." target="_blank" class="btn-nav">
+          <i class="fa-brands fa-whatsapp"></i> Falar agora
+        </a>
+      </div>
+      <button class="hamburger" id="hamburger"><i class="fa-solid fa-bars" id="menuIcon"></i></button>
+    </div>
+  </nav>
+
 
 <div class="container">
   <div class="breadcrumb">
@@ -159,7 +214,7 @@ body{background:#202020;color:#fff;font-family:'Inter',system-ui,sans-serif;
     </div>
   </div>
   <div class="container">
-    <div style="display:flex;justify-content:center;margin-bottom:40px"><div style="max-width:380px;width:100%;border-radius:20px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)"><img src="../assets/img/blog-bateria-aberta.jpg" alt="iPhone aberto mostrando bateria e internals" style="width:100%;height:auto;display:block" /></div></div>
+    <div style="display:flex;justify-content:center;margin-bottom:40px"><div style="max-width:380px;width:100%;border-radius:20px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)"><img src="../assets/img/blog-bateria-aberta.jpg" alt="iPhone aberto mostrando bateria e internals" style="width:100%;height:auto;display:block" loading="lazy" decoding="async" /></div></div>
   </div>
 </section>
 
@@ -437,7 +492,7 @@ body{background:#202020;color:#fff;font-family:'Inter',system-ui,sans-serif;
 <div class="container">
   <div class="cta-banner">
     <div class="cta-banner-text">
-      <h3>Bateria fraca?<br /><em>A iSolder resolve hoje.</em></h3>
+      <h3>Bateria fraca?<br /><em>Orçamento hoje mesmo.</em></h3>
       <p>Diagnóstico gratuito, troca com bateria certificada e 6 meses de garantia. Atendemos presencialmente em Itaguaí e via SEDEX de todo o Brasil.</p>
     </div>
     <a href="https://wa.me/5521960147576?text=Olá!%20Quero%20trocar%20a%20bateria%20do%20meu%20iPhone." target="_blank" class="cta-banner-btn">
@@ -471,5 +526,76 @@ carousel.addEventListener('touchend', function(e){ var dx = e.changedTouches[0].
 window.addEventListener('resize', function(){ track.style.transition='none'; updateCarousel(); setTimeout(function(){ track.style.transition=''; },50); });
 </script>
 
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="../index.html" class="logo">
+          <img src="../assets/img/logo-full.png" alt="Vitor iSolder" class="logo-img logo-img-footer" />
+        </a>
+        <p>Assistência especializada Apple em Itaguaí, RJ. Reparo de placa lógica, laudos técnicos e atendimento transparente desde 2020.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/vitor.isolder" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://youtube.com/@vitor.isolder" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://tiktok.com/@vitorisolder" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://maps.app.goo.gl/zm5rNsxPpcUqcPT39" target="_blank" aria-label="Google Maps"><i class="fa-brands fa-google"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h6>Serviços</h6>
+        <ul>
+          <li><a href="../index.html#reparo-placa">Reparo de Placa</a></li>
+          <li><a href="../index.html#reparos">Troca de Tela</a></li>
+          <li><a href="../index.html#reparos">Troca de Bateria</a></li>
+          <li><a href="../index.html#reparos">Face ID</a></li>
+          <li><a href="../index.html#reparos">Recuperação de dados</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h6>Navegação</h6>
+        <ul>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../index.html#historia">Nossa história</a></li>
+          <li><a href="../index.html#porque">Por que a iSolder</a></li>
+          <li><a href="../index.html#avaliacoes">Avaliações</a></li>
+          <li><a href="../index.html#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h6>Parcerias</h6>
+        <ul>
+          <li><a href="../corporativo.html">Seja um Lojista Parceiro</a></li>
+          <li><a href="../corporativo.html">Soluções para Empresas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Vitor iSolder · Itaguaí, RJ · CNPJ 41.632.649/0001-02</p>
+        <p>Empresa independente, sem vínculo com a Apple Inc.</p>
+      </div>
+      <div class="container footer-legal">
+        <a href="../politica-de-privacidade.html">Política de Privacidade</a>
+        <a href="../termos-de-uso.html">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="wa-wrap" id="waWrap">
+    <div class="wa-menu" id="waMenu">
+      <a href="https://wa.me/5521988476695?text=Olá!%20Somos%20lojistas." target="_blank" class="wa-opt">
+        <span>Lojistas & PJ</span><div class="wa-sm-btn"><i class="fa-brands fa-whatsapp"></i></div>
+      </a>
+      <a href="https://wa.me/5521960147576?text=Olá!%20Gostaria%20de%20um%20orçamento." target="_blank" class="wa-opt">
+        <span>Cliente Final</span><div class="wa-sm-btn"><i class="fa-brands fa-whatsapp"></i></div>
+      </a>
+    </div>
+    <button class="wa-btn" id="waBtn">
+      <i class="fa-brands fa-whatsapp" id="waIco"></i>
+      <i class="fa-solid fa-xmark" id="waX" style="display:none"></i>
+    </button>
+  </div>
+
+  <script src="../assets/js/main.js?v=4"></script>
+  <script src="../assets/js/glass.js?v=1" defer></script>
 </body>
 </html>

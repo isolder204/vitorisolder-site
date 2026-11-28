@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="lg">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -297,7 +297,8 @@ body{
   </style>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/refine.css?v=7" />
+  <link rel="stylesheet" href="assets/css/refine.css?v=15" />
+  <link rel="stylesheet" href="assets/css/glass.css?v=3" />
 </head>
 <body>
 
@@ -341,12 +342,12 @@ body{
           <a href="https://wa.me/5521960147576?text=Olá!%20Preciso%20de%20reparo%20no%20meu%20iPhone." target="_blank" class="btn btn-yellow btn-lg">
             <i class="fa-brands fa-whatsapp"></i> Solicitar orçamento
           </a>
-          <a href="index.html" class="btn btn-ghost btn-lg">← Voltar</a>
+          <a href="#modelos" class="btn btn-ghost btn-lg"><i class="fa-solid fa-magnifying-glass"></i> Encontrar meu modelo</a>
         </div>
         <div class="dp-hero-stats">
           <div class="dp-stat"><strong>+10 mil</strong><span>iPhones reparados</span></div>
           <div class="dp-stat"><strong>6 meses</strong><span>de garantia</span></div>
-          <div class="dp-stat"><strong>Profissional</strong><span>diagnóstico</span></div>
+          <div class="dp-stat"><strong>1 dia</strong><span>tempo médio de reparo</span></div>
         </div>
       </div>
       <div class="dp-hero-card">
@@ -356,7 +357,7 @@ body{
           <div class="dp-feature"><i class="fa-solid fa-file-lines"></i> Laudo técnico incluso</div>
           <div class="dp-feature"><i class="fa-solid fa-shield-halved"></i> 6 meses de garantia</div>
           <div class="dp-feature"><i class="fa-solid fa-truck"></i> Envio para todo o Brasil</div>
-          <div class="dp-feature"><i class="fa-solid fa-clock"></i> Reparo em até 24h</div>
+          <div class="dp-feature"><i class="fa-solid fa-clock"></i> Reparo em média de 1 dia</div>
           <div class="dp-feature"><i class="fa-solid fa-star"></i> 6 anos sem reclamações</div>
         </div>
       </div>
@@ -364,20 +365,25 @@ body{
   </section>
 
   <!-- MODELOS -->
-  <section class="dp-section">
+  <section class="dp-section" id="modelos">
     <div class="container">
       <div class="dp-section-header">
         <h2>Modelos que atendemos</h2>
         <p>Clique em uma linha para ver os modelos disponíveis — do iPhone X ao 17 Pro Max.</p>
       </div>
+      <div class="mf reveal">
+        <label class="mf-l" for="mfInput">Qual é o seu iPhone?</label>
+        <div class="mf-box"><i class="fa-solid fa-magnifying-glass"></i><input id="mfInput" type="search" inputmode="search" autocomplete="off" placeholder="Digite o modelo, ex.: iPhone 15 Pro" /></div>
+        <div class="mf-res" id="mfRes" hidden></div>
+      </div>
       <div class="series-list">
-        <div class="series-item">
+        <div class="series-item open">
           <div class="series-row">
             <span class="year-badge">2025</span>
             <span class="series-name">iPhone 17</span>
             <span class="series-desc">Chip A19 Pro, câmera avançada e design renovado</span>
             <span class="series-count">4 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -436,7 +442,7 @@ body{
             <span class="series-name">iPhone 16</span>
             <span class="series-desc">Chip A18, Apple Intelligence e botão de ação</span>
             <span class="series-count">4 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -495,7 +501,7 @@ body{
             <span class="series-name">iPhone 15</span>
             <span class="series-desc">USB-C, Dynamic Island e câmera 48MP</span>
             <span class="series-count">4 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -554,7 +560,7 @@ body{
             <span class="series-name">iPhone 14</span>
             <span class="series-desc">Always-on display, chip A15 e notch clássico</span>
             <span class="series-count">4 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -613,7 +619,7 @@ body{
             <span class="series-name">iPhone 13</span>
             <span class="series-desc">Chip A15 Bionic, bateria maior e ProMotion 120Hz</span>
             <span class="series-count">4 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -672,7 +678,7 @@ body{
             <span class="series-name">iPhone 12</span>
             <span class="series-desc">Primeiro iPhone com 5G e chip A14 Bionic</span>
             <span class="series-count">4 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -731,7 +737,7 @@ body{
             <span class="series-name">iPhone 11</span>
             <span class="series-desc">Chip A13 Bionic e câmera ultra-angular</span>
             <span class="series-count">3 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -779,7 +785,7 @@ body{
             <span class="series-name">iPhone X / XS / XR</span>
             <span class="series-desc">Primeiro iPhone com Face ID e tela OLED</span>
             <span class="series-count">4 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -843,54 +849,54 @@ body{
         <p>Todos com Diagnóstico Profissional, laudo técnico e 6 meses de garantia.</p>
       </div>
       <div class="repairs-grid">
-        <div class="repair-item">
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20troca%20de%20tela%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-display"></i></div>
           <div class="ri-info"><h4>Troca de Tela</h4><p>OLED original ou premium — imagem, touch e brilho íntegros</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20troca%20de%20bateria%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-battery-full"></i></div>
           <div class="ri-info"><h4>Troca de Bateria</h4><p>Bateria nova com 100% de capacidade e ciclos zerados</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20recupera%C3%A7%C3%A3o%20de%20Face%20ID%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-face-smile"></i></div>
           <div class="ri-info"><h4>Recuperação de Face ID</h4><p>Falhas de software e hardware no sistema de reconhecimento facial</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20reparo%20de%20placa%20l%C3%B3gica%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-microchip"></i></div>
           <div class="ri-info"><h4>Reparo de Placa Lógica</h4><p>Microssoldagem especializada — falhas complexas e dano por líquido</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20c%C3%A2mera%20frontal%20e%20traseira%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-camera"></i></div>
           <div class="ri-info"><h4>Câmera Frontal e Traseira</h4><p>Foco, estabilização e qualidade de imagem comprometidos</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20conector%20de%20carga%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-plug"></i></div>
           <div class="ri-info"><h4>Conector de Carga</h4><p>Lightning e USB-C — encaixe solto, sem carga ou carga lenta</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20dano%20por%20l%C3%ADquido%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-droplet"></i></div>
           <div class="ri-info"><h4>Dano por Líquido</h4><p>Limpeza ultrassônica + reparo dos componentes afetados</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20vidro%20frontal%20e%20traseiro%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-layer-group"></i></div>
           <div class="ri-info"><h4>Vidro Frontal e Traseiro</h4><p>Troca do vidro sem substituir o conjunto completo da tela</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20bot%C3%B5es%20e%20carca%C3%A7a%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
           <div class="ri-info"><h4>Botões e Carcaça</h4><p>Volume, power, silêncio, frame — original ou aftermarket premium</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20recupera%C3%A7%C3%A3o%20de%20dados%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-hard-drive"></i></div>
           <div class="ri-info"><h4>Recuperação de Dados</h4><p>Extração de fotos, contatos e arquivos de iPhones com falha</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20alto-falante%20e%20microfone%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-volume-high"></i></div>
           <div class="ri-info"><h4>Alto-falante e Microfone</h4><p>Sem som, voz abafada ou microfone sem resposta na chamada</p></div>
-        </div>
-        <div class="repair-item">
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20touch%20ID%20no%20meu%20iPhone." target="_blank" rel="noopener">
           <div class="ri-icon"><i class="fa-solid fa-fingerprint"></i></div>
           <div class="ri-info"><h4>Touch ID</h4><p>Botão home com falha no reconhecimento biométrico</p></div>
-        </div>
+        <span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
       </div>
     </div>
   </section>
@@ -905,7 +911,7 @@ body{
             <div class="faq-list">
         <div class="faq-item">
           <button class="faq-q">Quanto tempo leva o reparo? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
-          <div class="faq-a"><p>O prazo varia de acordo com o defeito e a disponibilidade das peças. Serviços mais simples podem ser concluídos no mesmo dia, enquanto reparos avançados em placa lógica exigem uma análise mais detalhada. Informamos o prazo estimado após o diagnóstico técnico.</p></div>
+          <div class="faq-a"><p>O prazo varia de acordo com o defeito e a disponibilidade das peças. O orçamento sai no mesmo dia e o reparo leva, em média, 1 dia. Já reparos avançados em placa lógica exigem uma análise mais detalhada. Informamos o prazo estimado após o diagnóstico técnico.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q">Meu aparelho precisa ficar para análise? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
@@ -937,7 +943,7 @@ body{
         </div>
         <div class="faq-item">
           <button class="faq-q">O orçamento tem custo? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
-          <div class="faq-a"><p>A análise técnica pode possuir custo dependendo do modelo e do defeito apresentado. Caso o reparo seja aprovado, esse valor poderá ser abatido conforme a condição informada no orçamento.</p></div>
+          <div class="faq-a"><p>Não. O orçamento é grátis e sem compromisso: você só paga se aprovar o reparo.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q">Os reparos possuem garantia? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
@@ -959,11 +965,22 @@ body{
           <button class="faq-q">Como sei se a bateria do meu iPhone precisa ser trocada? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
           <div class="faq-a"><p>Alguns sinais comuns são descarregamento rápido, desligamentos inesperados, aquecimento excessivo, lentidão e saúde da bateria reduzida.</p></div>
         </div>
+        <button type="button" class="faq-more" id="faqMore">Ver todas as perguntas <i class="fa-solid fa-chevron-down"></i></button>
       </div>
     </div>
   </section>
 
   <!-- CTA -->
+  <section class="dp-proof">
+    <div class="container">
+      <div class="dpp reveal">
+        <div class="dpp-score"><b>4,9</b><span class="dpp-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>no Google</small></div>
+        <div class="dpp-score"><b class="g">0</b><small>reclamações no Reclame Aqui</small></div>
+        <blockquote class="dpp-q">“Melhor experiência que já tive em uma assistência técnica. Muito transparentes, passando confiança e profissionalismo.”<cite>Alan Carlos · Google</cite></blockquote>
+        <blockquote class="dpp-q">“Trabalho de excelência, serviço rápido, seguro, limpo e com qualidade absurda! Essa assistência realmente entende de Apple!”<cite>Kailany Figueiredo · Google</cite></blockquote>
+      </div>
+    </div>
+  </section>
   <section class="dp-cta-section">
     <div class="container">
       <div class="dp-cta-box">
@@ -1022,7 +1039,7 @@ body{
     </div>
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <p>© 2025 Vitor iSolder · Itaguaí, RJ · CNPJ 41.632.649/0001-02</p>
+        <p>© 2026 Vitor iSolder · Itaguaí, RJ · CNPJ 41.632.649/0001-02</p>
         <p>Empresa independente, sem vínculo com a Apple Inc.</p>
       </div>
       <div class="container footer-legal">
@@ -1047,7 +1064,7 @@ body{
     </button>
   </div>
 
-  <script src="assets/js/main.js?v=3"></script>
+  <script src="assets/js/main.js?v=4"></script>
   <script>
     // Series accordion
     document.querySelectorAll('.series-row').forEach(row => {
@@ -1077,5 +1094,24 @@ body{
       });
     });
   </script>
+  <script>
+  (function(){
+    const list=document.querySelector('.faq-list'), more=document.getElementById('faqMore');
+    if(list&&more){ list.classList.add('faq-short'); more.addEventListener('click',()=>{list.classList.remove('faq-short'); more.remove();}); }
+    const inp=document.getElementById('mfInput'), res=document.getElementById('mfRes');
+    if(!inp) return;
+    const cards=[...document.querySelectorAll('.model-card')].map(c=>{const h=c.querySelector('h5'); const a=c.querySelector('.mc-btn-services'); return h&&a?{n:h.textContent.trim(),href:a.getAttribute('href'),spec:(c.querySelector('.mc-spec')||{}).textContent||''}:null}).filter(Boolean);
+    const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/["”]/g,'').replace(/\s+/g,' ').trim();
+    inp.addEventListener('input',()=>{
+      const q=norm(inp.value); if(!q){res.hidden=true;res.innerHTML='';return;}
+      const terms=q.split(' ');
+      const hits=cards.filter(c=>{const n=norm(c.n); return terms.every(t=>n.includes(t));}).slice(0,6);
+      res.hidden=false;
+      res.innerHTML=hits.length?hits.map(c=>`<a href="${c.href}"><b>${c.n}</b><span>${c.spec}</span><i class="fa-solid fa-arrow-right"></i></a>`).join('')
+        :`<p>Não achou? <a href="https://wa.me/5521960147576?text=${encodeURIComponent('Olá! Meu modelo é '+inp.value+'.')}" target="_blank" rel="noopener">Fale com a gente no WhatsApp</a></p>`;
+    });
+  })();
+  </script>
+  <script src="assets/js/glass.js?v=1" defer></script>
 </body>
 </html>

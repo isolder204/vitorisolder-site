@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="lg">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -333,7 +333,8 @@ body{
   </style>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/refine.css?v=7" />
+  <link rel="stylesheet" href="assets/css/refine.css?v=15" />
+  <link rel="stylesheet" href="assets/css/glass.css?v=3" />
 </head>
 <body>
   <nav class="navbar" id="navbar">
@@ -361,12 +362,12 @@ body{
         <p class="dp-hero-sub">iPad, Air, Pro e Mini — Diagnóstico Profissional, laudo técnico detalhado e 6 meses de garantia em cada serviço.</p>
         <div class="dp-hero-btns">
           <a href="https://wa.me/5521960147576?text=Olá!%20Preciso%20de%20reparo%20no%20meu%20iPad." target="_blank" class="btn btn-yellow btn-lg"><i class="fa-brands fa-whatsapp"></i> Solicitar orçamento</a>
-          <a href="index.html" class="btn btn-ghost btn-lg">← Voltar</a>
+          <a href="#modelos" class="btn btn-ghost btn-lg"><i class="fa-solid fa-magnifying-glass"></i> Encontrar meu modelo</a>
         </div>
         <div class="dp-hero-stats">
           <div class="dp-stat"><strong>+5 mil</strong><span>iPads reparados</span></div>
           <div class="dp-stat"><strong>6 meses</strong><span>de garantia</span></div>
-          <div class="dp-stat"><strong>Profissional</strong><span>diagnóstico</span></div>
+          <div class="dp-stat"><strong>1 dia</strong><span>tempo médio de reparo</span></div>
         </div>
       </div>
       <div class="dp-hero-card">
@@ -376,7 +377,7 @@ body{
           <div class="dp-feature"><i class="fa-solid fa-file-lines"></i> Laudo técnico incluso</div>
           <div class="dp-feature"><i class="fa-solid fa-shield-halved"></i> 6 meses de garantia</div>
           <div class="dp-feature"><i class="fa-solid fa-truck"></i> Envio para todo o Brasil</div>
-          <div class="dp-feature"><i class="fa-solid fa-clock"></i> Reparo em até 48h</div>
+          <div class="dp-feature"><i class="fa-solid fa-clock"></i> Reparo em média de 1 dia</div>
           <div class="dp-feature"><i class="fa-solid fa-star"></i> 6 anos sem reclamações</div>
         </div>
       </div>
@@ -390,18 +391,23 @@ body{
         <h2>Modelos que atendemos</h2>
         <p>Clique em uma linha para ver os modelos disponíveis — da linha básica ao iPad Pro M4.</p>
       </div>
+      <div class="mf reveal">
+        <label class="mf-l" for="mfInput">Qual é o seu iPad?</label>
+        <div class="mf-box"><i class="fa-solid fa-magnifying-glass"></i><input id="mfInput" type="search" inputmode="search" autocomplete="off" placeholder="Digite o modelo, ex.: iPad Pro 11" 1ª gen" /></div>
+        <div class="mf-res" id="mfRes" hidden></div>
+      </div>
 
       <!-- ACCORDION POR FAMÍLIA -->
       <div class="series-list">
 
         <!-- iPad Pro -->
-        <div class="series-item">
+        <div class="series-item open">
           <div class="series-row">
             <span class="year-badge">2018–24</span>
             <span class="series-name">iPad Pro</span>
             <span class="series-desc">Modelos com chip M4, M2, M1 e versões com Face ID</span>
             <span class="series-count">10 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -466,7 +472,7 @@ body{
             <span class="series-name">iPad Air</span>
             <span class="series-desc">Modelos com chip M3, M2, M1 e gerações anteriores</span>
             <span class="series-count">6 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -511,7 +517,7 @@ body{
             <span class="series-name">iPad Mini</span>
             <span class="series-desc">Modelos compactos de alta performance</span>
             <span class="series-count">2 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -536,7 +542,7 @@ body{
             <span class="series-name">iPad</span>
             <span class="series-desc">Gerações de entrada com conector Lightning ou USB-C</span>
             <span class="series-count">4 modelos</span>
-            <i class="fa-solid fa-chevron-down series-chevron"></i>
+            <span class="series-open">Ver modelos</span><i class="fa-solid fa-chevron-down series-chevron"></i>
           </div>
           <div class="models-panel">
             <div class="model-cards">
@@ -574,16 +580,16 @@ body{
     <div class="container">
       <div class="dp-section-header"><h2>Reparos disponíveis</h2><p>Diagnóstico Profissional + laudo técnico. Garantia de 6 meses.</p></div>
       <div class="repairs-grid">
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-display"></i></div><div class="ri-info"><h4>Troca de Tela</h4><p>LCD e OLED — com ou sem Touch ID integrado na tela</p></div></div>
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-battery-full"></i></div><div class="ri-info"><h4>Troca de Bateria</h4><p>Autonomia restaurada ao padrão original com ciclos zerados</p></div></div>
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-face-smile"></i></div><div class="ri-info"><h4>Face ID (iPad Pro)</h4><p>Recuperação de Face ID nos modelos iPad Pro com TrueDepth</p></div></div>
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-fingerprint"></i></div><div class="ri-info"><h4>Touch ID</h4><p>Botão home e lateral — reconhecimento de digital com falha</p></div></div>
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-plug"></i></div><div class="ri-info"><h4>Conector de Carga</h4><p>Lightning e USB-C — sem carga ou encaixe com mau contato</p></div></div>
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-microchip"></i></div><div class="ri-info"><h4>Reparo de Placa Lógica</h4><p>Microssoldagem em falhas complexas e dano por líquido</p></div></div>
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-camera"></i></div><div class="ri-info"><h4>Câmera</h4><p>Frontal e traseira — foco, flash e qualidade comprometidos</p></div></div>
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-droplet"></i></div><div class="ri-info"><h4>Dano por Líquido</h4><p>Limpeza e recuperação de componentes afetados por líquido</p></div></div>
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-volume-high"></i></div><div class="ri-info"><h4>Alto-falante e Microfone</h4><p>Áudio distorcido, sem som ou microfone com falha</p></div></div>
-        <div class="repair-item"><div class="ri-icon"><i class="fa-solid fa-hard-drive"></i></div><div class="ri-info"><h4>Recuperação de Dados</h4><p>Extração de dados de iPads com falha ou tela quebrada</p></div></div>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20troca%20de%20tela%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-display"></i></div><div class="ri-info"><h4>Troca de Tela</h4><p>LCD e OLED — com ou sem Touch ID integrado na tela</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20troca%20de%20bateria%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-battery-full"></i></div><div class="ri-info"><h4>Troca de Bateria</h4><p>Autonomia restaurada ao padrão original com ciclos zerados</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20face%20ID%20%28iPad%20pro%29%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-face-smile"></i></div><div class="ri-info"><h4>Face ID (iPad Pro)</h4><p>Recuperação de Face ID nos modelos iPad Pro com TrueDepth</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20touch%20ID%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-fingerprint"></i></div><div class="ri-info"><h4>Touch ID</h4><p>Botão home e lateral — reconhecimento de digital com falha</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20conector%20de%20carga%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-plug"></i></div><div class="ri-info"><h4>Conector de Carga</h4><p>Lightning e USB-C — sem carga ou encaixe com mau contato</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20reparo%20de%20placa%20l%C3%B3gica%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-microchip"></i></div><div class="ri-info"><h4>Reparo de Placa Lógica</h4><p>Microssoldagem em falhas complexas e dano por líquido</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20c%C3%A2mera%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-camera"></i></div><div class="ri-info"><h4>Câmera</h4><p>Frontal e traseira — foco, flash e qualidade comprometidos</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20dano%20por%20l%C3%ADquido%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-droplet"></i></div><div class="ri-info"><h4>Dano por Líquido</h4><p>Limpeza e recuperação de componentes afetados por líquido</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20alto-falante%20e%20microfone%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-volume-high"></i></div><div class="ri-info"><h4>Alto-falante e Microfone</h4><p>Áudio distorcido, sem som ou microfone com falha</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
+        <a class="repair-item" href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Preciso%20de%20recupera%C3%A7%C3%A3o%20de%20dados%20no%20meu%20iPad." target="_blank" rel="noopener"><div class="ri-icon"><i class="fa-solid fa-hard-drive"></i></div><div class="ri-info"><h4>Recuperação de Dados</h4><p>Extração de dados de iPads com falha ou tela quebrada</p></div><span class="ri-go">Orçar <i class="fa-solid fa-arrow-right"></i></span></a>
       </div>
     </div>
   </section>
@@ -595,7 +601,7 @@ body{
             <div class="faq-list">
         <div class="faq-item">
           <button class="faq-q">Quanto tempo leva o reparo? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
-          <div class="faq-a"><p>O prazo varia de acordo com o defeito e a disponibilidade das peças. Serviços mais simples podem ser concluídos no mesmo dia, enquanto reparos avançados em placa lógica exigem uma análise mais detalhada. Informamos o prazo estimado após o diagnóstico técnico.</p></div>
+          <div class="faq-a"><p>O prazo varia de acordo com o defeito e a disponibilidade das peças. O orçamento sai no mesmo dia e o reparo leva, em média, 1 dia. Já reparos avançados em placa lógica exigem uma análise mais detalhada. Informamos o prazo estimado após o diagnóstico técnico.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q">Meu aparelho precisa ficar para análise? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
@@ -627,7 +633,7 @@ body{
         </div>
         <div class="faq-item">
           <button class="faq-q">O orçamento tem custo? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
-          <div class="faq-a"><p>A análise técnica pode possuir custo dependendo do modelo e do defeito apresentado. Caso o reparo seja aprovado, esse valor poderá ser abatido conforme a condição informada no orçamento.</p></div>
+          <div class="faq-a"><p>Não. O orçamento é grátis e sem compromisso: você só paga se aprovar o reparo.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q">Os reparos possuem garantia? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
@@ -649,10 +655,21 @@ body{
           <button class="faq-q">Como sei se a bateria do meu aparelho precisa ser trocada? <span class="faq-icon"><i class="fa-solid fa-plus"></i></span></button>
           <div class="faq-a"><p>Alguns sinais comuns são descarregamento rápido, desligamentos inesperados, aquecimento excessivo, lentidão e saúde da bateria reduzida.</p></div>
         </div>
+        <button type="button" class="faq-more" id="faqMore">Ver todas as perguntas <i class="fa-solid fa-chevron-down"></i></button>
       </div>
     </div>
   </section>
 
+  <section class="dp-proof">
+    <div class="container">
+      <div class="dpp reveal">
+        <div class="dpp-score"><b>4,9</b><span class="dpp-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>no Google</small></div>
+        <div class="dpp-score"><b class="g">0</b><small>reclamações no Reclame Aqui</small></div>
+        <blockquote class="dpp-q">“Melhor experiência que já tive em uma assistência técnica. Muito transparentes, passando confiança e profissionalismo.”<cite>Alan Carlos · Google</cite></blockquote>
+        <blockquote class="dpp-q">“Trabalho de excelência, serviço rápido, seguro, limpo e com qualidade absurda! Essa assistência realmente entende de Apple!”<cite>Kailany Figueiredo · Google</cite></blockquote>
+      </div>
+    </div>
+  </section>
   <section class="dp-cta-section">
     <div class="container">
       <div class="dp-cta-box">
@@ -682,12 +699,12 @@ body{
       <div class="footer-col"><h6>Navegação</h6><ul><li><a href="index.html#historia">Nossa história</a></li><li><a href="index.html#porque">Por que a iSolder</a></li><li><a href="index.html#avaliacoes">Avaliações</a></li><li><a href="index.html#contato">Contato</a></li><li><a href="https://www.reclameaqui.com.br/empresa/41-632-649-vitor-hugo-silva-de-souza/sobre/" target="_blank">Reclame Aqui</a></li></ul></div>
       <div class="footer-col"><h6>Parcerias</h6><ul><li><a href="corporativo.html">Seja um Lojista Parceiro</a></li><li><a href="corporativo.html">Soluções para Empresas</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><div class="container footer-bottom-inner"><p>© 2025 Vitor iSolder · Itaguaí, RJ · CNPJ 41.632.649/0001-02</p><p>Empresa independente, sem vínculo com a Apple Inc.</p></div><div class="container footer-legal"><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-de-uso.html">Termos de Uso</a></div></div>
+    <div class="footer-bottom"><div class="container footer-bottom-inner"><p>© 2026 Vitor iSolder · Itaguaí, RJ · CNPJ 41.632.649/0001-02</p><p>Empresa independente, sem vínculo com a Apple Inc.</p></div><div class="container footer-legal"><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-de-uso.html">Termos de Uso</a></div></div>
   </footer>
 
   <div class="wa-wrap" id="waWrap"><div class="wa-menu" id="waMenu"><a href="https://wa.me/5521988476695?text=Olá!%20Somos%20lojistas." target="_blank" class="wa-opt"><span>Lojistas & PJ</span><div class="wa-sm-btn"><i class="fa-brands fa-whatsapp"></i></div></a><a href="https://wa.me/5521960147576?text=Olá!%20Gostaria%20de%20um%20orçamento." target="_blank" class="wa-opt"><span>Cliente Final</span><div class="wa-sm-btn"><i class="fa-brands fa-whatsapp"></i></div></a></div><button class="wa-btn" id="waBtn"><i class="fa-brands fa-whatsapp" id="waIco"></i><i class="fa-solid fa-xmark" id="waX" style="display:none"></i></button></div>
 
-  <script src="assets/js/main.js?v=3"></script>
+  <script src="assets/js/main.js?v=4"></script>
   <script>
     document.querySelectorAll('.series-row').forEach(row => {
       row.addEventListener('click', () => {
@@ -715,5 +732,24 @@ body{
       });
     });
   </script>
+  <script>
+  (function(){
+    const list=document.querySelector('.faq-list'), more=document.getElementById('faqMore');
+    if(list&&more){ list.classList.add('faq-short'); more.addEventListener('click',()=>{list.classList.remove('faq-short'); more.remove();}); }
+    const inp=document.getElementById('mfInput'), res=document.getElementById('mfRes');
+    if(!inp) return;
+    const cards=[...document.querySelectorAll('.model-card')].map(c=>{const h=c.querySelector('h5'); const a=c.querySelector('.mc-btn-services'); return h&&a?{n:h.textContent.trim(),href:a.getAttribute('href'),spec:(c.querySelector('.mc-spec')||{}).textContent||''}:null}).filter(Boolean);
+    const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/["”]/g,'').replace(/\s+/g,' ').trim();
+    inp.addEventListener('input',()=>{
+      const q=norm(inp.value); if(!q){res.hidden=true;res.innerHTML='';return;}
+      const terms=q.split(' ');
+      const hits=cards.filter(c=>{const n=norm(c.n); return terms.every(t=>n.includes(t));}).slice(0,6);
+      res.hidden=false;
+      res.innerHTML=hits.length?hits.map(c=>`<a href="${c.href}"><b>${c.n}</b><span>${c.spec}</span><i class="fa-solid fa-arrow-right"></i></a>`).join('')
+        :`<p>Não achou? <a href="https://wa.me/5521960147576?text=${encodeURIComponent('Olá! Meu modelo é '+inp.value+'.')}" target="_blank" rel="noopener">Fale com a gente no WhatsApp</a></p>`;
+    });
+  })();
+  </script>
+  <script src="assets/js/glass.js?v=1" defer></script>
 </body>
 </html>

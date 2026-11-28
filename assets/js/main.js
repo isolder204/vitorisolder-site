@@ -193,3 +193,16 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
   });
 });
+
+// Barra de progresso (navegadores sem animation-timeline)
+if (!(window.CSS && CSS.supports('animation-timeline: scroll()'))) {
+  let spTick = false;
+  const setSp = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    document.documentElement.style.setProperty('--sp', max > 0 ? (scrollY / max).toFixed(4) : 0);
+    spTick = false;
+  };
+  addEventListener('scroll', () => { if (!spTick) { spTick = true; requestAnimationFrame(setSp); } }, { passive: true });
+  addEventListener('resize', setSp, { passive: true });
+  setSp();
+}

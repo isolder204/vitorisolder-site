@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="lg">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -127,7 +127,8 @@ body{
   </style>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/refine.css?v=7" />
+  <link rel="stylesheet" href="../assets/css/refine.css?v=15" />
+  <link rel="stylesheet" href="../assets/css/glass.css?v=3" />
 </head>
 <body>
 
@@ -172,7 +173,7 @@ body{
     </div>
     <div class="container">
       <div class="article-hero-img">
-        <img src="../assets/img/blog-tecnico-trabalhando.jpg" alt="Técnico realizando microssoldagem em placa lógica de iPhone no laboratório iSolder" />
+        <img src="../assets/img/blog-tecnico-trabalhando.jpg" alt="Técnico realizando microssoldagem em placa lógica de iPhone no laboratório iSolder" fetchpriority="high" />
       </div>
     </div>
   </section>
@@ -192,7 +193,7 @@ body{
         <p>Diferente de um computador tradicional, os dispositivos Apple usam placas extremamente compactas — com componentes minúsculos soldados diretamente na superfície, sem soquetes ou encaixes removíveis. Isso torna o design mais fino e eficiente, mas também significa que qualquer falha em um desses componentes afeta o funcionamento do aparelho inteiro.</p>
 
         <figure class="article-img">
-          <img src="../assets/img/blog-placa-em-maos.jpg" alt="Placa lógica de iPhone nas mãos do técnico" />
+          <img src="../assets/img/blog-placa-em-maos.jpg" alt="Placa lógica de iPhone nas mãos do técnico" loading="lazy" decoding="async" />
           <figcaption>Placa lógica de iPhone: centenas de componentes em poucos centímetros quadrados</figcaption>
         </figure>
 
@@ -221,7 +222,7 @@ body{
         <p>O primeiro passo é identificar com precisão o que está com defeito. Usamos microscópio estereoscópico e equipamentos de medição elétrica para mapear os sinais da placa e localizar onde a falha está ocorrendo.</p>
 
         <figure class="article-img">
-          <img src="../assets/img/blog-placa-iphone-defeito.jpg" alt="iPhone com defeito sendo diagnosticado antes do reparo de placa lógica" />
+          <img src="../assets/img/blog-placa-iphone-defeito.jpg" alt="iPhone com defeito sendo diagnosticado antes do reparo de placa lógica" loading="lazy" decoding="async" />
           <figcaption>Diagnóstico inicial: identificar o comportamento do aparelho antes de abrir a placa</figcaption>
         </figure>
 
@@ -231,11 +232,11 @@ body{
 
         <div class="img-grid">
           <figure>
-            <img src="../assets/img/blog-placa-separada.jpg" alt="Placa lógica separada do iPhone para reparo" />
+            <img src="../assets/img/blog-placa-separada.jpg" alt="Placa lógica separada do iPhone para reparo" loading="lazy" decoding="async" />
             <figcaption>Placa removida e pronta para inspeção detalhada</figcaption>
           </figure>
           <figure>
-            <img src="../assets/img/blog-placa-aquecida.jpg" alt="Placa sendo aquecida com hot air para remoção de componente" />
+            <img src="../assets/img/blog-placa-aquecida.jpg" alt="Placa sendo aquecida com hot air para remoção de componente" loading="lazy" decoding="async" />
             <figcaption>Aquecimento controlado para remoção de chip com hot air</figcaption>
           </figure>
         </div>
@@ -245,7 +246,7 @@ body{
         <p>Com a falha localizada, o componente danificado é removido com ar quente controlado (hot air) e substituído por um componente equivalente, soldado com estação de precisão sob microscópio. Os componentes em placas Apple chegam a ter menos de 0,5mm — invisíveis a olho nu — e o posicionamento precisa ser milimétrico.</p>
 
         <figure class="article-img">
-          <img src="../assets/img/blog-tecnico-reparo.jpg" alt="Técnico realizando microssoldagem em placa lógica de iPhone sob microscópio" />
+          <img src="../assets/img/blog-tecnico-reparo.jpg" alt="Técnico realizando microssoldagem em placa lógica de iPhone sob microscópio" loading="lazy" decoding="async" />
           <figcaption>Microssoldagem sob microscópio: posicionamento de componente com precisão de décimos de milímetro</figcaption>
         </figure>
 
@@ -408,6 +409,7 @@ body{
     </button>
   </div>
 
-  <script src="../assets/js/main.js?v=3"></script>
+  <script src="../assets/js/main.js?v=4"></script>
+  <script src="../assets/js/glass.js?v=1" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="lg">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -116,7 +116,8 @@ body{
   </style>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/refine.css?v=7" />
+  <link rel="stylesheet" href="../assets/css/refine.css?v=15" />
+  <link rel="stylesheet" href="../assets/css/glass.css?v=3" />
 </head>
 <body>
 
@@ -161,7 +162,7 @@ body{
     </div>
     <div class="container">
       <div class="article-hero-img">
-        <img src="../assets/img/blog-vidro-trincado.jpg" alt="iPhone com vidro trincado — tela OLED ainda funcionando normalmente" />
+        <img src="../assets/img/blog-vidro-trincado.jpg" alt="iPhone com vidro trincado — tela OLED ainda funcionando normalmente" fetchpriority="high" />
       </div>
     </div>
   </section>
@@ -228,7 +229,7 @@ body{
         <p>O vidro trincado é separado do display usando uma placa de aquecimento a temperatura controlada — geralmente entre 70°C e 80°C. O calor amolece o adesivo OCA que une as camadas sem danificar o OLED. A separação é feita com fio de molibdênio ultrafino, passado manualmente entre as camadas.</p>
 
         <figure class="article-img">
-          <img src="../assets/img/blog-vidro-separacao.jpg" alt="Processo de separação do vidro trincado do display OLED no laboratório iSolder" />
+          <img src="../assets/img/blog-vidro-separacao.jpg" alt="Processo de separação do vidro trincado do display OLED no laboratório iSolder" loading="lazy" decoding="async" />
           <figcaption>Separação do vidro na placa de aquecimento — o display OLED permanece intacto na parte inferior</figcaption>
         </figure>
 
@@ -247,7 +248,7 @@ body{
         <p>Com o reparo concluído, testamos imagem, toque, Face ID, True Tone e brilho automático. O aparelho só é liberado após aprovação em todos os pontos — ligando normalmente no laboratório antes de ir para o cliente.</p>
 
         <figure class="article-img">
-          <img src="../assets/img/blog-vidro-resultado.jpg" alt="iPhone com vidro novo ligando normalmente após troca de vidro no laboratório iSolder" />
+          <img src="../assets/img/blog-vidro-resultado.jpg" alt="iPhone com vidro novo ligando normalmente após troca de vidro no laboratório iSolder" loading="lazy" decoding="async" />
           <figcaption>iPhone após a troca de vidro — display OLED original preservado, aparelho funcionando normalmente</figcaption>
         </figure>
 
@@ -396,6 +397,7 @@ body{
     </button>
   </div>
 
-  <script src="../assets/js/main.js?v=3"></script>
+  <script src="../assets/js/main.js?v=4"></script>
+  <script src="../assets/js/glass.js?v=1" defer></script>
 </body>
 </html>
