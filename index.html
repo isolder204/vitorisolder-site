@@ -2384,7 +2384,7 @@ body{
   </style>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/refine.css?v=6" />
+  <link rel="stylesheet" href="assets/css/refine.css?v=7" />
 </head>
 <body>
 
@@ -2541,25 +2541,30 @@ body{
   </div>
   <script>
   (function(){
-    const vh = () => innerHeight;
-    let rows = [], ticking = false;
-    function frame(){
-      rows.forEach(el => {
-        const r = el.getBoundingClientRect();
-        if(r.bottom < -100 || r.top > vh()+100) return;
-        const progc = (r.top + r.height/2) / vh() - 0.5;
-        el.style.transform = `translateX(${progc * +el.dataset.plxX * vh() * 2}px)`;
-      });
-      ticking = false;
-    }
-    function onScroll(){
-      if(!ticking){ requestAnimationFrame(frame); ticking = true; }
-    }
-    document.addEventListener('DOMContentLoaded', function(){
-      rows = Array.from(document.querySelectorAll('[data-plx-x]'));
+    function init(){
+      const rows = Array.from(document.querySelectorAll('[data-plx-x]'));
+      rows.forEach(el => el.style.setProperty('--plx', el.dataset.plxX));
+      if (window.CSS && CSS.supports('animation-timeline: view()')) {
+        document.documentElement.classList.add('sda');
+        return;
+      }
+      let ticking = false;
+      function frame(){
+        const vh = innerHeight;
+        const rects = rows.map(el => el.getBoundingClientRect());
+        rows.forEach((el, i) => {
+          const r = rects[i];
+          if (r.bottom < -100 || r.top > vh + 100) return;
+          const p = (r.top + r.height / 2) / vh - 0.5;
+          el.style.transform = `translate3d(${(p * el.dataset.plxX * vh * 2).toFixed(1)}px,0,0)`;
+        });
+        ticking = false;
+      }
       frame();
-      window.addEventListener('scroll', onScroll, {passive:true});
-    });
+      addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, {passive:true});
+      addEventListener('resize', frame, {passive:true});
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
   })();
   </script>
 
@@ -2999,21 +3004,17 @@ body{
   <script>
   (function(){
     const bg = document.getElementById('ra2BgNum');
-    if(!bg) return;
+    if (!bg || (window.CSS && CSS.supports('animation-timeline: view()'))) return;
     const section = bg.parentElement;
     let ticking2 = false;
     function frame(){
       const r = section.getBoundingClientRect();
-      const vh = innerHeight;
-      const prog = 1 - (r.bottom / (vh + r.height));
-      const tx = 18 - prog * 24;
-      const ty = -90 + prog * 12;
-      bg.style.transform = `translate(${tx}%, ${ty}%)`;
+      const prog = 1 - (r.bottom / (innerHeight + r.height));
+      bg.style.transform = `translate3d(${(18 - prog * 24).toFixed(2)}%, ${(-90 + prog * 12).toFixed(2)}%, 0)`;
       ticking2 = false;
     }
-    function onScroll2(){ if(!ticking2){ requestAnimationFrame(frame); ticking2=true; } }
     frame();
-    window.addEventListener('scroll', onScroll2, {passive:true});
+    addEventListener('scroll', () => { if (!ticking2) { ticking2 = true; requestAnimationFrame(frame); } }, {passive:true});
   })();
   </script>
 

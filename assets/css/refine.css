@@ -729,3 +729,28 @@ html body .rm-repair-wa i{color:#25D366!important}
 @keyframes r-fade-in{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){html body .nav-links.open,html body.menu-open::after{animation:none}}
 html body.menu-open .wa-wrap{opacity:0;pointer-events:none;transition:opacity .2s}
+
+/* ---------- Faixas com rolagem: animação no compositor ---------- */
+html body .band-row,
+html body .ra2-bg-num{will-change:transform;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+@supports (animation-timeline: view()){
+  html.sda body .band-row[data-plx-x]{
+    animation:r-plx linear both;animation-timeline:view();animation-range:cover 0% cover 100%;
+  }
+  html.sda body :is(.band,.cta-band,.cta-final,.ra2-section){overflow:clip!important}
+  html.sda body .ra2-section{view-timeline-name:--ra2}
+  html.sda body .ra2-bg-num{
+    animation:r-plx-ra linear both;animation-timeline:--ra2;animation-range:cover 0% cover 100%;
+  }
+}
+@keyframes r-plx{
+  from{transform:translate3d(calc(var(--plx,0) * 100vh),0,0)}
+  to{transform:translate3d(calc(var(--plx,0) * -100vh),0,0)}
+}
+@keyframes r-plx-ra{
+  from{transform:translate3d(18%,-90%,0)}
+  to{transform:translate3d(-6%,-78%,0)}
+}
+@media (prefers-reduced-motion:reduce){
+  html.sda body .band-row[data-plx-x],html.sda body .ra2-bg-num{animation:none}
+}
