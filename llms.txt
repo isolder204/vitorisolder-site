@@ -1,0 +1,36 @@
+# Vitor iSolder
+
+> Assistência técnica especializada em aparelhos Apple (iPhone, iPad, MacBook e Apple Watch) em Itaguaí, Rio de Janeiro, com atendimento em todo o Brasil via SEDEX. Laboratório próprio de microeletrônica: troca de vidro preservando a tela original e reparo de placa lógica por microssoldagem, em vez de trocar a peça ou o aparelho inteiro.
+
+Fatos principais:
+- Empresa: Vitor iSolder LTDA, CNPJ 41.632.649/0001-02, em operação desde 2020.
+- Endereço: Rua Doutor Monteiro Mendes, 67, Sala 204, Centro, Itaguaí, RJ, CEP 23812-345.
+- Horário: segunda a sexta, 9h30 às 18h30; sábado, 9h30 às 15h30.
+- Contato: WhatsApp (21) 96014-7576 (clientes) e (21) 98847-6695 (lojistas e empresas). E-mail falecom@vitorisolder.com.
+- Orçamento grátis e sem compromisso, normalmente no mesmo dia. Reparo em média de 1 dia.
+- Garantia de 6 meses em todos os reparos, com laudo técnico.
+- Mais de 10 mil aparelhos reparados, nota 4,9 no Google e nenhuma reclamação no Reclame Aqui.
+- Técnicos certificados em hardware Apple. Empresa independente, sem vínculo com a Apple Inc.
+
+## Reparos por aparelho
+
+- [Reparo de iPhone](https://vitorisolder.com/iphone): do iPhone X ao iPhone 17 Pro Max. Tela, vidro, bateria, Face ID, câmeras, conector, placa lógica, dano por líquido, recuperação de dados.
+- [Reparo de iPad](https://vitorisolder.com/ipad): iPad, iPad Air, iPad Pro e iPad Mini.
+- [Reparo de MacBook](https://vitorisolder.com/macbook): MacBook Air e Pro, Intel e Apple Silicon (M1 a M4).
+- [Reparo de Apple Watch](https://vitorisolder.com/watch): Series 4 a 10, SE e Ultra.
+- [Empresas e lojistas](https://vitorisolder.com/corporativo): reparo em volume, faturamento por CNPJ e laudos para terceiros.
+
+## Guias técnicos
+
+- [iPad Não Liga: Como Identificamos e Substituímos o Chip de Carga Hydra](https://vitorisolder.com/blog/ipad-nao-liga-falha-chip-carga-hydra): iPad que não carrega nem liga? Na maioria dos casos, o culpado é o chip de carga Hydra. Entenda o diagnóstico e o processo de reparo de placa utilizado no lab iSolder.
+- [iPhone Caiu na Água: O Que Fazer Agora — Guia de Emergência Passo a Passo](https://vitorisolder.com/blog/iphone-caiu-na-agua-o-que-fazer): iPhone caiu na água? Siga este guia de emergência: o que fazer agora, os erros que destroem o aparelho (arroz, secador) e como é o processo de recuperação no laboratório.
+- [MacBook Molhado: O Protocolo Completo de Recuperação de Placa Lógica que Usamos no Lab](https://vitorisolder.com/blog/macbook-molhou-recuperacao-placa-logica): Líquido no MacBook é emergência. A velocidade e a técnica nos primeiros 30 minutos definem se a placa sobrevive. Conheça o protocolo de recuperação que usamos no lab iSolder.
+- [Reparo de Placa Lógica: O Que É, Como Funciona e Quando Vale a Pena](https://vitorisolder.com/blog/reparo-de-placa-logica-iphone-macbook-microssoldagem): Entenda o que é um reparo de placa lógica em iPhone e MacBook, como a microssoldagem funciona na prática, quais defeitos têm solução e por que essa alternativa pode economizar centenas de reais.
+- [Troca de Bateria do iPhone: Tudo Que Você Precisa Saber — Quando Trocar, Como Funciona e Como Preservar](https://vitorisolder.com/blog/troca-de-bateria-iphone-quando-trocar-e-como-funciona): Tudo sobre troca de bateria do iPhone: quando trocar, como identificar bateria fraca, o processo de substituição no laboratório e cuidados preventivos. Confira nossos planos Fix, Premium e Select.
+- [Troca de Vidro do Apple Watch: Por Que Preservar a Tela OLED Original Faz Toda a Diferença](https://vitorisolder.com/blog/troca-de-vidro-apple-watch-preserva-tela-oled): Entenda por que a troca de vidro do Apple Watch preservando a tela OLED original é tecnicamente superior à substituição completa do display. Processo detalhado pelo lab iSolder.
+- [Troca de Vidro do iPhone: Como Preservar a Tela Original e Economizar de Verdade](https://vitorisolder.com/blog/troca-de-vidro-iphone-preserva-tela-original): Saiba quando é possível trocar só o vidro do iPhone sem trocar a tela inteira, como o processo funciona na prática e por que escolher um técnico especializado faz toda a diferença.
+
+## Opcional
+
+- [Todos os artigos](https://vitorisolder.com/blog)
+- [Política de privacidade](https://vitorisolder.com/politica-de-privacidade)

@@ -1,6 +1,23 @@
 User-agent: *
 Allow: /
-
 Disallow: /reparo-modelo.html
 
-Sitemap: https://www.vitorisolder.com/sitemap.xml
+# Robôs de IA são bem-vindos
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://vitorisolder.com/sitemap.xml
