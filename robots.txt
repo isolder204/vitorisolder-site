@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /reparo-modelo.html
+Disallow: /reparo-modelo
+Disallow: /obrigado
 
 # Robôs de IA são bem-vindos
 User-agent: GPTBot

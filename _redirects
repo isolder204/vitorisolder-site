@@ -1,0 +1,22 @@
+# Endereços sem .html (padrão oficial). 301 para quem chega pelo endereço antigo.
+/index.html  /  301!
+/blog.html  /blog  301!
+/blog/ipad-nao-liga-falha-chip-carga-hydra.html  /blog/ipad-nao-liga-falha-chip-carga-hydra  301!
+/blog/iphone-caiu-na-agua-o-que-fazer.html  /blog/iphone-caiu-na-agua-o-que-fazer  301!
+/blog/macbook-molhou-recuperacao-placa-logica.html  /blog/macbook-molhou-recuperacao-placa-logica  301!
+/blog/reparo-de-placa-logica-iphone-macbook-microssoldagem.html  /blog/reparo-de-placa-logica-iphone-macbook-microssoldagem  301!
+/blog/troca-de-bateria-iphone-quando-trocar-e-como-funciona.html  /blog/troca-de-bateria-iphone-quando-trocar-e-como-funciona  301!
+/blog/troca-de-vidro-apple-watch-preserva-tela-oled.html  /blog/troca-de-vidro-apple-watch-preserva-tela-oled  301!
+/blog/troca-de-vidro-iphone-preserva-tela-original.html  /blog/troca-de-vidro-iphone-preserva-tela-original  301!
+/corporativo.html  /corporativo  301!
+/enviar.html  /enviar  301!
+/ipad.html  /ipad  301!
+/iphone.html  /iphone  301!
+/macbook.html  /macbook  301!
+/obrigado.html  /obrigado  301!
+/orcamento.html  /orcamento  301!
+/politica-de-privacidade.html  /politica-de-privacidade  301!
+/reparo-modelo.html  /reparo-modelo  301!
+/termos-de-uso.html  /termos-de-uso  301!
+/watch.html  /watch  301!
+/acompanhar-reparo.html  /acompanhar-reparo  301!

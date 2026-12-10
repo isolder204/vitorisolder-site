@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="lg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pedido recebido | Vitor iSolder</title>
+  <meta name="description" content="Recebemos seu pedido de orçamento." />
+  <link rel="icon" href="assets/img/favicon-dark.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/img/favicon-dark.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Vitor iSolder" />
+  <meta property="og:title" content="Pedido recebido | Vitor iSolder" />
+  <meta property="og:description" content="Recebemos seu pedido de orçamento." />
+  <meta property="og:url" content="https://vitorisolder.com/obrigado" />
+  <meta property="og:image" content="https://vitorisolder.com/assets/img/logo-icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JFD0B4B629"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-JFD0B4B629');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/style.css?v=4" />
+  <style>
+:root{--y:#FFD500;--bk:#202020;--graph:#333533;--dust:#D6D6D6;--w80:rgba(255,255,255,0.8)}
+*{box-sizing:border-box}
+body{
+  background-color:#202020;color:#fff;font-family:'Inter',sans-serif;
+  background-image:
+    linear-gradient(rgba(51,53,51,0.14) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(51,53,51,0.14) 1px,transparent 1px),
+    linear-gradient(rgba(51,53,51,0.06) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(51,53,51,0.06) 1px,transparent 1px);
+  background-size:32px 32px,32px 32px,8px 8px,8px 8px;
+  background-attachment:fixed;
+}
+.logo-img{height:90px;width:auto;display:block;mix-blend-mode:screen;filter:brightness(1.15)}
+.logo-img-footer{height:120px}
+.navbar{padding:8px 0!important;background:#202020!important}
+.navbar.scrolled{padding:4px 0!important;background:rgba(32,32,32,0.96)!important;backdrop-filter:blur(16px)}
+@media(max-width:768px){.nav-links,.nav-ctas{display:none!important}.hamburger{display:block!important}.nav-links.open{display:flex!important;flex-direction:column;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(32,32,32,0.98);align-items:center;justify-content:center;gap:40px;z-index:800}}
+
+/* BREADCRUMB */
+.breadcrumb{padding:100px 0 0;font-size:.8rem;color:var(--dust)}
+.breadcrumb a{color:var(--dust);text-decoration:none;transition:color .2s}
+.breadcrumb a:hover{color:var(--y)}
+.breadcrumb span{margin:0 8px;opacity:.4}
+
+/* LEGAL HERO */
+.legal-hero{padding:32px 0 56px}
+.legal-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:5px 14px;border-radius:100px;
+  background:rgba(255,213,0,0.1);border:1px solid rgba(255,213,0,0.25);
+  font-size:.7rem;font-weight:700;color:#FFD500;
+  letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px;
+}
+.legal-hero h1{font-size:clamp(2rem,4vw,3rem);font-weight:900;line-height:1.1;letter-spacing:-.025em;margin-bottom:12px}
+.legal-hero h1 em{color:#FFD500;font-style:normal}
+.legal-meta{font-size:.8rem;color:rgba(255,255,255,0.35);margin-top:8px}
+
+/* LEGAL CONTENT */
+.legal-body{padding:0 0 80px}
+.legal-content{max-width:780px}
+.legal-intro{
+  font-size:.95rem;color:var(--dust);line-height:1.85;
+  padding:28px;background:rgba(255,255,255,0.03);
+  border:1px solid rgba(51,53,51,0.8);border-radius:16px;
+  margin-bottom:48px;
+}
+.legal-section{margin-bottom:44px}
+.legal-section h2{
+  font-size:1.05rem;font-weight:800;color:#fff;
+  text-transform:uppercase;letter-spacing:.06em;
+  margin-bottom:16px;padding-bottom:12px;
+  border-bottom:1px solid rgba(51,53,51,0.8);
+}
+.legal-section h2 span{color:#FFD500}
+.legal-section p{font-size:.9rem;color:var(--dust);line-height:1.85;margin-bottom:12px}
+.legal-section ul{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-direction:column;gap:10px}
+.legal-section ul li{
+  display:flex;align-items:flex-start;gap:10px;
+  font-size:.9rem;color:var(--dust);line-height:1.7;
+}
+.legal-section ul li::before{
+  content:'•';color:#FFD500;font-size:1.1rem;
+  flex-shrink:0;margin-top:1px;
+}
+.legal-contact-box{
+  background:rgba(255,255,255,0.03);border:1px solid rgba(51,53,51,0.8);
+  border-radius:16px;padding:28px;margin-top:16px;
+}
+.legal-contact-box p{margin:0 0 8px;font-size:.88rem;color:var(--dust);line-height:1.7}
+.legal-contact-box p:last-child{margin:0}
+.legal-contact-box strong{color:#fff}
+
+/* FOOTER */
+.footer{background:#181818;border-top:1px solid rgba(51,53,51,0.8);padding:60px 0 0}
+.footer-inner{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px;align-items:start}
+.footer-brand>p{font-size:.84rem;color:var(--dust);line-height:1.75;max-width:300px}
+.footer-social{display:flex;gap:10px;margin-top:20px}
+.footer-social a{width:38px;height:38px;border-radius:9px;background:rgba(255,255,255,0.04);border:1px solid #333533;display:flex;align-items:center;justify-content:center;font-size:.95rem;color:var(--dust);transition:.2s;text-decoration:none}
+.footer-social a:hover{background:rgba(255,213,0,0.1);border-color:rgba(255,213,0,0.3);color:#FFD500}
+.footer-col h6{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dust);margin-bottom:18px}
+.footer-col ul{display:flex;flex-direction:column;gap:10px;list-style:none;padding:0;margin:0}
+.footer-col a{font-size:.85rem;color:var(--dust);transition:color .2s;text-decoration:none}
+.footer-col a:hover{color:#FFD500}
+.footer-bottom{border-top:1px solid rgba(51,53,51,0.8);padding:20px 0}
+.footer-bottom-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.footer-bottom p{font-size:.75rem;color:rgba(255,255,255,0.25);margin:0}
+.footer-legal{display:flex;gap:20px;justify-content:center;padding:10px 0;margin-top:10px;border-top:1px solid rgba(51,53,51,0.5)}
+.footer-legal a{font-size:.72rem;color:#a3a3a3;text-decoration:none;transition:color .2s}
+.footer-legal a:hover{color:#FFD500}
+@media(max-width:900px){.footer-inner{grid-template-columns:1fr 1fr;gap:36px}}
+@media(max-width:600px){.footer-inner{grid-template-columns:1fr}.footer-bottom-inner{flex-direction:column;text-align:center}.footer-legal{flex-direction:column;align-items:center;gap:10px}}
+  </style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/refine.css?v=28" />
+  <link rel="stylesheet" href="assets/css/glass.css?v=3" />
+  <link rel="canonical" href="https://vitorisolder.com/obrigado" />
+  <script type="application/ld+json" data-ld="pagina">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Pedido recebido"
+ }
+]
+  </script>
+  <meta name="robots" content="noindex" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-wrap">
+      <a href="/" class="logo"><img src="assets/img/logo-icon.png" alt="Vitor iSolder" class="logo-img" /></a>
+            <ul class="nav-links" id="navLinks">
+        <li><a href="/#reparos">Reparos</a></li>
+        <li><a href="/corporativo">Para Empresas</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/#historia">Sobre nós</a></li>
+        <li><a href="/#contato">Contato</a></li>
+        <li><a class="nav-track" href="/acompanhar-reparo">Acompanhar reparo</a></li>
+      </ul>
+      <div class="nav-ctas"><a href="https://wa.me/5521960147576?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn-nav" data-orc>Orçamento grátis</a></div>
+      <button class="hamburger" id="hamburger"><i class="fa-solid fa-bars" id="menuIcon"></i></button>
+    </div>
+  </nav>
+
+
+  <section class="pg-hero">
+    <div class="container pg-narrow" style="text-align:center">
+      <span class="lab-tag">Pedido recebido</span>
+      <h1>Obrigado!<br/><em>Já recebemos seu pedido.</em></h1>
+      <p class="pg-sub" style="margin-left:auto;margin-right:auto">Respondemos em minutos pelo WhatsApp, em horário comercial. Se preferir, fale agora com a gente.</p>
+      <div class="pg-ctas" style="justify-content:center"><a href="https://wa.me/5521960147576" target="_blank" rel="noopener" class="btn btn-yellow btn-lg"><i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp</a><a href="/" class="btn btn-ghost btn-lg">Voltar ao início</a></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="logo" style="margin-bottom:14px;display:inline-flex"><img src="assets/img/logo-full.png" alt="Vitor iSolder" class="logo-img logo-img-footer" /></a>
+        <p>Assistência especializada Apple em Itaguaí, RJ. Reparo de placa lógica, laudos técnicos e atendimento transparente desde 2020.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/vitor.isolder" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://youtube.com/@vitor.isolder" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://tiktok.com/@vitorisolder" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://maps.app.goo.gl/zm5rNsxPpcUqcPT39" target="_blank" rel="noopener"><i class="fa-brands fa-google"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h6>Dispositivos</h6><ul><li><a href="/iphone">iPhone</a></li><li><a href="/ipad">iPad</a></li><li><a href="/macbook">MacBook</a></li><li><a href="/watch">Apple Watch</a></li></ul></div>
+      <div class="footer-col"><h6>Navegação</h6><ul><li><a href="/orcamento">Orçamento rápido</a></li><li><a href="/enviar">Enviar seu aparelho</a></li><li><a href="/#historia">Nossa história</a></li><li><a href="/#porque">Por que a iSolder</a></li><li><a href="/#avaliacoes">Avaliações</a></li><li><a href="/#contato">Contato</a></li><li><a href="https://www.reclameaqui.com.br/empresa/41-632-649-vitor-hugo-silva-de-souza/sobre/" target="_blank" rel="noopener">Reclame Aqui</a></li></ul></div>
+      <div class="footer-col"><h6>Parcerias</h6><ul><li><a href="/corporativo">Seja um Lojista Parceiro</a></li><li><a href="/corporativo">Soluções para Empresas</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Vitor iSolder · Itaguaí, RJ · CNPJ 41.632.649/0001-02</p>
+        <p>Empresa independente, sem vínculo com a Apple Inc.</p>
+      </div>
+      <div class="container footer-legal"><span class="fl-links"><a href="/politica-de-privacidade">Política de Privacidade</a>
+        <a href="/termos-de-uso">Termos de Uso</a></span><span class="foot-pay"><span class="fp-t">Pagamento</span><span><i class="fa-brands fa-pix"></i>Pix 5% off</span><span><i class="fa-solid fa-credit-card"></i>Crédito em até 12x</span><span><i class="fa-regular fa-credit-card"></i>Débito</span><span><i class="fa-solid fa-money-bill-wave"></i>Dinheiro</span></span></div>
+    </div>
+  </footer>
+
+  <div class="wa-wrap" id="waWrap"><div class="wa-menu" id="waMenu"><a href="https://wa.me/5521988476695?text=Olá!%20Somos%20lojistas." target="_blank" rel="noopener" class="wa-opt"><span>Lojistas & PJ</span><div class="wa-sm-btn"><i class="fa-brands fa-whatsapp"></i></div></a><a href="https://wa.me/5521960147576?text=Olá!%20Gostaria%20de%20um%20orçamento." target="_blank" rel="noopener" class="wa-opt"><span>Cliente Final</span><div class="wa-sm-btn"><i class="fa-brands fa-whatsapp"></i></div></a></div><button class="wa-btn" id="waBtn"><i class="fa-brands fa-whatsapp" id="waIco"></i><i class="fa-solid fa-xmark" id="waX" style="display:none"></i></button></div>
+
+  <script src="assets/js/main.js?v=5"></script>
+  <script src="assets/js/glass.js?v=1" defer></script>
+  <script src="assets/js/orcamento.js?v=5" defer></script>
+</body>
+</html>

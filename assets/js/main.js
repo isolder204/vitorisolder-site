@@ -189,7 +189,8 @@ if ('IntersectionObserver' in window) {
 // Smooth scroll
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
-    const target = document.querySelector(a.getAttribute('href'));
+    const h = a.getAttribute('href'); if (h.length < 2) return;
+    let target = null; try { target = document.querySelector(h); } catch (_) {}
     if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
   });
 });

@@ -8,8 +8,11 @@ Fatos principais:
 - Horário: segunda a sexta, 9h30 às 18h30; sábado, 9h30 às 15h30.
 - Contato: WhatsApp (21) 96014-7576 (clientes) e (21) 98847-6695 (lojistas e empresas). E-mail falecom@vitorisolder.com.
 - Orçamento grátis e sem compromisso, normalmente no mesmo dia. Reparo em média de 1 dia.
+- Prêmio LocalBest Ouro 2024: 1º lugar em Assistência Técnica de Celular e Acessórios em Itaguaí (RJ).
+- Sistema próprio YellowOS, desenvolvido pela iSolder: pelo link do reparo (enviado pelo WhatsApp) o cliente acompanha as etapas em tempo real (recebido, orçamento, aguardando reparo, em reparo, pronto, entregue), vê o diagnóstico do técnico, aprova ou recusa o orçamento, escolhe planos de reparo, paga com Pix e consulta a garantia. Detalhes: https://vitorisolder.com/acompanhar-reparo
+- Formas de pagamento: Pix (5% de desconto), cartão de crédito em até 12x, cartão de débito e dinheiro.
 - Garantia de 6 meses em todos os reparos, com laudo técnico.
-- Mais de 10 mil aparelhos reparados, nota 4,9 no Google e nenhuma reclamação no Reclame Aqui.
+- Mais de 10 mil aparelhos reparados, nota 4,9 no Google (185 avaliações) e nenhuma reclamação no Reclame Aqui.
 - Técnicos certificados em hardware Apple. Empresa independente, sem vínculo com a Apple Inc.
 
 ## Reparos por aparelho
@@ -18,6 +21,9 @@ Fatos principais:
 - [Reparo de iPad](https://vitorisolder.com/ipad): iPad, iPad Air, iPad Pro e iPad Mini.
 - [Reparo de MacBook](https://vitorisolder.com/macbook): MacBook Air e Pro, Intel e Apple Silicon (M1 a M4).
 - [Reparo de Apple Watch](https://vitorisolder.com/watch): Series 4 a 10, SE e Ultra.
+- [Enviar seu aparelho](https://vitorisolder.com/enviar): passo a passo para enviar pelos Correios ou transportadora de qualquer estado, endereço de envio e perguntas frequentes.
+- [Acompanhar reparo](https://vitorisolder.com/acompanhar-reparo): como funciona o YellowOS, o sistema de acompanhamento de reparos da iSolder.
+- [Orçamento rápido](https://vitorisolder.com/orcamento): formulário de 30 segundos para orçamento ou agendamento de visita.
 - [Empresas e lojistas](https://vitorisolder.com/corporativo): reparo em volume, faturamento por CNPJ e laudos para terceiros.
 
 ## Guias técnicos
