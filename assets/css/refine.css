@@ -1650,3 +1650,54 @@ html body .pk-agencia{margin-top:20px;display:inline-flex;align-items:center;gap
   html body .pk-steps p{font-size:14px;margin-left:44px}
   html body .pk-agencia{display:flex;justify-content:center;width:100%;font-size:14px;padding:14px 12px}
 }
+/* vídeo do tutorial (enviar) */
+html body .pk-video{position:relative}
+html body .yt-lite,html body .pk-video iframe{all:unset;display:block;position:relative;width:100%;aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid var(--r-line);background:#111;cursor:pointer;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+html body .pk-video iframe{border:0;cursor:auto}
+html body .yt-lite img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+html body .yt-lite:hover img{transform:scale(1.02)}
+html body .yt-play{position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;display:grid;place-items:center;background:var(--r-y);color:#111;font-size:24px;box-shadow:0 0 0 10px rgba(255,213,0,.22);transition:transform .25s}
+html body .yt-play i{margin-left:4px}
+html body .yt-lite:hover .yt-play{transform:scale(1.08)}
+html body .yt-lite:focus-visible{outline:2px solid var(--r-y);outline-offset:3px}
+html body .yt-dur{position:absolute;right:12px;bottom:12px;padding:4px 9px;border-radius:8px;background:rgba(0,0,0,.75);color:#fff;font-size:12.5px;font-weight:600}
+html body .pk-vcap{margin:12px 0 0;font-size:13.5px;color:var(--r-muted)}html body .pk-vcap i{color:#ff4d4d;margin-right:6px}
+@media (max-width:768px){html body .yt-lite,html body .pk-video iframe{border-radius:16px}html body .yt-play{width:60px;height:60px;margin:-30px 0 0 -30px;font-size:19px}}
+html body .yt-play{left:auto;top:auto;right:14px;bottom:14px;width:auto;height:auto;margin:0;padding:10px 16px 10px 14px;border-radius:12px;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+html body .yt-play i{margin:0;font-size:13px}
+html body .yt-play small{font-size:12.5px;font-weight:500;opacity:.7;padding-left:8px;border-left:1px solid rgba(0,0,0,.25)}
+html body .yt-lite:hover .yt-play{transform:translateY(-2px)}
+@media (max-width:768px){html body .yt-play{right:10px;bottom:10px;width:auto;height:auto;margin:0;padding:8px 12px;font-size:13.5px}}
+/* mapa: estados sem clientes em vermelho suave + chamada "falta você" */
+html body .br-map path:not(.on){fill:rgba(255,77,77,.16);stroke:#16171b}
+html body .br-map path:not(.on):hover{fill:rgba(255,77,77,.32)}
+html body .br-leg .k-off{background:rgba(255,77,77,.45);margin-left:10px}
+html body .br-falta{margin-top:22px;padding:16px 18px;border-radius:16px;border:1px solid rgba(255,77,77,.3);background:rgba(255,77,77,.06)}
+html body .br-falta b{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:500;color:#fff}
+html body .br-falta b i{color:#ff6b6b}
+html body .br-falta p{margin:6px 0 0;font-size:13.5px;line-height:1.55;color:var(--r-muted)}
+html body .br-falta-cta{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;font-weight:500;color:#ff8a8a!important;text-decoration:none}
+html body .br-falta-cta:hover{color:#fff!important}
+/* botão Assistir em vermelho */
+html body .yt-play{background:#FF0033!important;color:#fff!important;box-shadow:0 8px 24px rgba(255,0,51,.45),0 0 0 4px rgba(255,0,51,.18)!important}
+html body .yt-play small{border-left-color:rgba(255,255,255,.35)!important;opacity:.85}
+html body .yt-lite:hover .yt-play{background:#e6002e!important}
+@media (prefers-reduced-motion:no-preference){html body .yt-play{animation:ytpulse 2.4s ease-in-out infinite}}
+@keyframes ytpulse{0%,100%{box-shadow:0 8px 24px rgba(255,0,51,.45),0 0 0 4px rgba(255,0,51,.18)}50%{box-shadow:0 8px 24px rgba(255,0,51,.45),0 0 0 9px rgba(255,0,51,.08)}}
+html body .br-pin .br-pulse{transform-box:fill-box;transform-origin:center}
+html body .br-grid{grid-template-areas:"txt map" "falta map";grid-template-rows:auto 1fr;row-gap:0}
+html body .br-txt{grid-area:txt}html body .br-wrap{grid-area:map}html body .br-falta{grid-area:falta;align-self:start}
+html body .br-leg{gap:8px 16px}
+html body .br-leg em{font-style:normal;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+html body .br-leg .k-on,html body .br-leg .k-off{margin-left:0}
+@media (max-width:900px){html body .br-grid{grid-template-areas:"txt" "map" "falta";grid-template-rows:auto}html body .br-falta{margin-top:0}}
+/* mapa: vermelho mais suave e frase curta */
+html body .br-map path:not(.on){fill:rgba(255,95,95,.07)!important;stroke:rgba(255,120,120,.28)!important;stroke-width:1!important}
+html body .br-map path:not(.on):hover{fill:rgba(255,95,95,.14)!important}
+html body .br-leg .k-off{background:rgba(255,95,95,.12)!important;border:1px solid rgba(255,120,120,.45)}
+html body .br-falta{margin:18px 0 0!important;padding:0!important;border:0!important;background:none!important;border-radius:0!important;font-size:14.5px;line-height:1.5;color:var(--r-muted);display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+html body .br-falta b{display:inline;font-weight:500;color:#ff9b9b;font-size:inherit}
+html body .br-falta a{display:inline-flex;align-items:center;gap:6px;color:var(--r-y)!important;font-weight:500;text-decoration:none;white-space:nowrap}
+html body .br-falta a i{font-size:12px;transition:transform .2s}html body .br-falta a:hover i{transform:translateX(3px)}
+@media (max-width:900px){html body .br-falta{margin-top:-8px!important;justify-content:center;text-align:center}}
+@media (max-width:900px){html body .br-grid{row-gap:16px!important}html body .br-falta{margin-top:0!important}}
