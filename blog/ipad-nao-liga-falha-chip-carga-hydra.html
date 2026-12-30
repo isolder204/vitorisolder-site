@@ -13,7 +13,7 @@
   <meta property="og:title" content="iPad Não Liga: Como Identificamos e Substituímos o Chip de Carga Hydra" />
   <meta property="og:description" content="iPad que não carrega e não liga é diagnóstico corriqueiro no lab. Na maioria dos casos, o culpado é o chip Hydra — e a solução é reparo de placa, não troca do iPad." />
   <meta property="og:url" content="https://vitorisolder.com/blog/ipad-nao-liga-falha-chip-carga-hydra" />
-  <meta property="og:image" content="https://vitorisolder.com/assets/img/bancada.jpg" />
+  <meta property="og:image" content="https://vitorisolder.com/assets/img/blog-ipad.jpg" />
   <meta property="article:author" content="Vitor Hugo" />
   <meta property="article:published_time" content="2025-07-08" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,7 +22,6 @@
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-JFD0B4B629');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="../assets/css/style.css?v=25" />
   <style>
@@ -112,21 +111,21 @@ body{
   </style>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/refine.css?v=39" />
+  <link rel="stylesheet" href="../assets/css/refine.css?v=40" />
   <link rel="stylesheet" href="../assets/css/glass.css?v=3" />
   <script type="application/ld+json" data-ld="pagina">
 [
  {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "iPad Não Liga: Como Identificamos e Substituímos o Chip de Carga Hydra",
+  "headline": "iPad não liga nem carrega: o chip de carga Hydra",
   "description": "iPad que não carrega nem liga? Na maioria dos casos, o culpado é o chip de carga Hydra. Entenda o diagnóstico e o processo de reparo de placa utilizado no lab iSolder.",
   "datePublished": "2025-07-08",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-30",
   "inLanguage": "pt-BR",
   "mainEntityOfPage": "https://vitorisolder.com/blog/ipad-nao-liga-falha-chip-carga-hydra",
   "url": "https://vitorisolder.com/blog/ipad-nao-liga-falha-chip-carga-hydra",
-  "image": "https://vitorisolder.com/assets/img/bancada.jpg",
+  "image": "https://vitorisolder.com/assets/img/blog-ipad.jpg",
   "author": {
    "@type": "Person",
    "name": "Vitor Hugo",
@@ -162,11 +161,49 @@ body{
     "item": "https://vitorisolder.com/blog/ipad-nao-liga-falha-chip-carga-hydra"
    }
   ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Por que meu iPad não liga nem carrega?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "As causas mais comuns são o chip de carga (Hydra), a bateria em descarga profunda, o conector ou o cabo e carregador. O diagnóstico com fonte de bancada separa uma coisa da outra."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "O que faz o chip Hydra do iPad?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Ele controla a porta USB-C e a carga: negocia com o carregador, regula a tensão para a bateria e avisa o sistema que há energia conectada. Quando falha, o iPad simplesmente não reconhece o carregador."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Tem conserto ou preciso comprar outro iPad?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Na maioria dos casos tem conserto: o chip é substituído por microssoldagem e o iPad volta a carregar, com seus dados preservados."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Meu iPad é Lightning. Vocês atendem?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Sim. Nos modelos com Lightning o componente de carga é outro, mas o protocolo de diagnóstico é parecido."
+    }
+   }
+  ]
  }
 ]
   </script>
 </head>
-<body>
+<body class="ax">
 
   <nav class="navbar" id="navbar">
     <div class="nav-wrap">
@@ -199,16 +236,17 @@ body{
   <section class="article-header">
     <div class="container">
       <span class="article-cat">Reparo de Placa</span>
-      <h1>iPad Não Liga: Como Identificamos e Substituímos o Chip de Carga Hydra</h1>
+      <h1>iPad não liga nem carrega: o chip de carga Hydra</h1>
       <div class="article-meta">
         <span><i class="fa-solid fa-user"></i> Vitor Hugo — Fundador & Técnico Especialista</span>
         <span><i class="fa-regular fa-calendar"></i> Julho de 2025</span>
         <span><i class="fa-regular fa-clock"></i> 7 minutos de leitura</span>
       </div>
-    </div>
+    <!--ax:tldr--><div class="ax-tldr"><p class="ax-tldr-t">Resposta rápida</p><ul><li>iPad sem queda nem contato com líquido que parou de carregar e ligar: na maioria dos casos é o <strong>chip de carga (Hydra)</strong>.</li><li>A solução é reparo de placa — trocar o chip por microssoldagem —, não trocar o iPad.</li><li>Não deixe dias na tomada esperando “reativar”: a bateria pode entrar em descarga profunda.</li><li>Diagnóstico antes de qualquer custo; você só aprova se fizer sentido.</li></ul><div class="ax-tldr-b"><a href="/orcamento" data-orc data-orc-prob="Não carrega" data-orc-dev="ipad" class="ax-btn ax-btn-y">Pedir orçamento</a><a href="https://wa.me/5521960147576?text=Olá!%20Meu%20iPad%20não%20liga%20e%20gostaria%20de%20um%20diagnóstico." target="_blank" rel="noopener" class="ax-btn ax-btn-g"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div></div><!--/ax:tldr-->
+                        </div>
     <div class="container">
       <div class="article-hero-img">
-        <img src="../assets/img/blog-ipad.jpg" alt="iPad no bancada de reparo — iSolder" loading="lazy" />
+        <img class="ax-hero" fetchpriority="high" src="../assets/img/blog-ipad.webp" alt="iPad na bancada de reparo — iSolder" />
       </div>
     </div>
   </section>
@@ -216,14 +254,15 @@ body{
   <div class="container">
     <div class="article-layout">
       <article class="article-body">
-
+      <!--ax:toc--><details class="ax-toc"><summary>Neste artigo <span>6 tópicos</span></summary><ol><li><a href="#o-que-e-o-chip-hydra-e-o-que-ele-faz">O que é o chip Hydra e o que ele faz</a></li><li><a href="#como-fazemos-o-diagnostico">Como fazemos o diagnóstico</a></li><li><a href="#o-processo-de-substituicao">O processo de substituição</a></li><li><a href="#o-que-acontece-quando-o-cliente-ignora-o-problem">O que acontece quando o cliente ignora o problema</a></li><li><a href="#modelos-de-ipad-mais-afetados">Modelos de iPad mais afetados</a></li><li><a href="#recebemos-de-todo-o-brasil">Recebemos de todo o Brasil</a></li><li><a href="#perguntas">Perguntas frequentes</a></li></ol></details><!--/ax:toc-->
+                              
         <p>Todo técnico com experiência em hardware Apple já viu esse quadro inúmeras vezes: um iPad aparentemente saudável, sem histórico de queda ou contato com líquido, que simplesmente para de ligar. O cliente conecta na tomada, nada acontece. Pressiona o botão power por 30 segundos, nada. O aparelho parece morto.</p>
 
         <p>Na grande maioria dos casos que chegam até o nosso lab com esse sintoma, o responsável é um único componente: o <strong>chip de carga Hydra</strong> — e a solução é reparo de placa, não troca do iPad.</p>
 
-        <h2>O que é o chip Hydra e o que ele faz</h2>
+        <h2 id="o-que-e-o-chip-hydra-e-o-que-ele-faz">O que é o chip Hydra e o que ele faz</h2>
 
-        <p>O Hydra (ou U6300 em diagramas de referência) é o controlador de carga integrado da placa lógica dos iPads. Ele é responsável por:</p>
+        <p>“Hydra” é o nome usado na bancada para o controlador da porta USB-C e da carga na placa lógica dos iPads. Ele é responsável por:</p>
 
         <ul>
           <li>Gerenciar o protocolo de comunicação USB-C entre o carregador e o dispositivo</li>
@@ -239,7 +278,7 @@ body{
           <p><strong>Por que o Hydra falha?</strong> As causas mais comuns são: uso prolongado de carregadores não certificados (especialmente carregadores com PD mal calibrado), contato breve com umidade no conector, e simplesmente desgaste após anos de uso intenso. Não é defeito de fabricação — é componente que tem vida útil.</p>
         </div>
 
-        <h2>Como fazemos o diagnóstico</h2>
+        <h2 id="como-fazemos-o-diagnostico">Como fazemos o diagnóstico</h2>
 
         <p>O diagnóstico correto é o que separa o reparo bem-feito do reparo que vai voltar com o mesmo problema em três meses. No lab da iSolder, seguimos um protocolo específico para iPads que não carregam:</p>
 
@@ -255,7 +294,7 @@ body{
         <h3>Etapa 4 — Confirmação via DCPS</h3>
         <p>Conectamos o iPad a uma fonte de corrente de precisão (DCPS) e analisamos a curva de consumo ao longo do tempo. Isso nos permite confirmar com certeza se o problema está no Hydra ou em outro componente da cadeia de carga.</p>
 
-        <h2>O processo de substituição</h2>
+        <h2 id="o-processo-de-substituicao">O processo de substituição</h2>
 
         <p>Com o diagnóstico confirmado, partimos para a substituição do Hydra. O processo exige precisão — o chip é um BGA (Ball Grid Array) com pontos de solda microscópicos na face inferior, invisíveis a olho nu.</p>
 
@@ -268,17 +307,17 @@ body{
           <li><strong>Testes de carga e funcionalidade</strong> — reconectamos a bateria e verificamos se o iPad reconhece o carregador, se a corrente de carga está dentro do esperado e se todos os recursos do iPad funcionam normalmente.</li>
         </ol>
 
-        <h2>O que acontece quando o cliente ignora o problema</h2>
+        <h2 id="o-que-acontece-quando-o-cliente-ignora-o-problem">O que acontece quando o cliente ignora o problema</h2>
 
         <p>É muito comum o cliente esperar semanas antes de procurar assistência. Nesse período, algumas tentativas caseiras — como deixar o iPad na tomada por dias seguidos com esperança de "reativar" a bateria — podem agravar o problema.</p>
 
-        <p>Uma bateria que fica descarregada por tempo prolongado sofre sulfatação irreversível das células. Quando isso acontece, o reparo do Hydra resolve o problema de carga, mas a bateria precisa ser substituída também. O custo do reparo sobe.</p>
+        <p>Uma bateria de íons de lítio que fica totalmente descarregada por muito tempo entra em <strong>descarga profunda</strong>: a tensão cai abaixo do limite de segurança e as células perdem capacidade de forma permanente. Quando isso acontece, o reparo do Hydra resolve o problema de carga, mas a bateria precisa ser substituída também. O custo do reparo sobe.</p>
 
         <div class="callout">
           <p><strong>Nossa recomendação:</strong> Assim que o iPad parar de carregar, traga para diagnóstico. Diagnóstico é gratuito, não gera compromisso de reparo e define com precisão o que de fato está falhando antes de qualquer custo.</p>
         </div>
 
-        <h2>Modelos de iPad mais afetados</h2>
+        <h2 id="modelos-de-ipad-mais-afetados">Modelos de iPad mais afetados</h2>
 
         <p>Atendemos essa falha em praticamente todos os modelos com conector USB-C:</p>
 
@@ -290,13 +329,18 @@ body{
           <li>iPad (10ª geração)</li>
         </ul>
 
+        <p>Os modelos mais novos — iPad Pro com chip M4 ou M5, iPad Air com M2 ou M3, iPad mini com A17 Pro e iPad com A16 — passam pelo mesmo protocolo de diagnóstico.</p>
+
         <p>Também atendemos modelos Lightning com falha no chip de carga — nesses casos o componente é diferente, mas o protocolo de diagnóstico é similar.</p>
 
-        <h2>Recebemos de todo o Brasil</h2>
+        <h2 id="recebemos-de-todo-o-brasil">Recebemos de todo o Brasil</h2>
 
         <p>Se você está fora do Rio de Janeiro, pode nos enviar o iPad via SEDEX. Entre em contato pelo WhatsApp para receber as instruções de embalagem e o endereço de envio. Realizamos o reparo e devolvemos com laudo técnico completo e nota de serviço.</p>
 
-      </article>
+      <!--ax:onde--><section class="ax-onde" aria-labelledby="onde-fazer"><h2 id="onde-fazer">Onde fazer esse reparo</h2><p><strong>Em Itaguaí (RJ):</strong> Rua Dr. Monteiro Mendes, 67, Sala 204, Centro — perto de quem vem de Seropédica, Mangaratiba, Angra dos Reis e de toda a Costa Verde. <strong>De qualquer lugar do Brasil:</strong> envie pelos Correios e acompanhe cada etapa pelo link do reparo.</p><ul class="ax-links"><li><a href="/ipad"><b>Reparo de iPad</b><span>Serviços, modelos atendidos e perguntas frequentes</span></a></li><li><a href="/enviar"><b>Enviar pelos Correios</b><span>Passo a passo de embalagem e endereço</span></a></li><li><a href="/orcamento" data-orc data-orc-prob="Não carrega" data-orc-dev="ipad"><b>Orçamento rápido</b><span>Leva 30 segundos; resposta no mesmo dia</span></a></li></ul><p class="ax-fatos">Atendimento pelo WhatsApp 24 horas · Garantia de 6 meses · Pix com 5% de desconto ou até 12x no cartão · +10 mil reparos</p></section><!--/ax:onde-->
+      <!--ax:faq--><section class="ax-faq"><h2 id="perguntas">Perguntas frequentes</h2><details><summary>Por que meu iPad não liga nem carrega?</summary><p>As causas mais comuns são o chip de carga (Hydra), a bateria em descarga profunda, o conector ou o cabo e carregador. O diagnóstico com fonte de bancada separa uma coisa da outra.</p></details><details><summary>O que faz o chip Hydra do iPad?</summary><p>Ele controla a porta USB-C e a carga: negocia com o carregador, regula a tensão para a bateria e avisa o sistema que há energia conectada. Quando falha, o iPad simplesmente não reconhece o carregador.</p></details><details><summary>Tem conserto ou preciso comprar outro iPad?</summary><p>Na maioria dos casos tem conserto: o chip é substituído por microssoldagem e o iPad volta a carregar, com seus dados preservados.</p></details><details><summary>Meu iPad é Lightning. Vocês atendem?</summary><p>Sim. Nos modelos com Lightning o componente de carga é outro, mas o protocolo de diagnóstico é parecido.</p></details></section><!--/ax:faq-->
+      <!--ax:rel--><section class="ax-rel"><h2 id="leia-tambem">Leia também</h2><ul class="ax-rel-list"><li><a href="/blog/reparo-de-placa-logica-iphone-macbook-microssoldagem"><img src="../assets/img/blog-tecnico-trabalhando-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>Reparo de placa lógica: quando vale a pena</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/macbook-molhou-recuperacao-placa-logica"><img src="../assets/img/blog-macbook-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>MacBook molhou: recuperação da placa</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/iphone-caiu-na-agua-o-que-fazer"><img src="../assets/img/blog-molhado-aberto-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPhone caiu na água: o que fazer agora</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li></ul></section><!--/ax:rel-->
+    </article>
 
       <aside class="article-sidebar">
         <div class="sidebar-card">
@@ -308,18 +352,7 @@ body{
         </div>
         <div class="sidebar-card">
           <h5>Leia também</h5>
-          <a href="/blog/troca-de-vidro-apple-watch-preserva-tela-oled" class="related-post">
-            <div class="related-thumb">
-              <img src="../assets/img/blog-watch.jpg" alt="Apple Watch" loading="lazy" />
-            </div>
-            <span>Troca de Vidro Apple Watch: OLED Original</span>
-          </a>
-          <a href="/blog/macbook-molhou-recuperacao-placa-logica" class="related-post">
-            <div class="related-thumb">
-              <img src="../assets/img/blog-macbook.jpg" alt="MacBook molhado" loading="lazy" />
-            </div>
-            <span>MacBook Molhado: Protocolo de Recuperação</span>
-          </a>
+          <ul class="ax-rel-list ax-rel-side"><li><a href="/blog/reparo-de-placa-logica-iphone-macbook-microssoldagem"><img src="../assets/img/blog-tecnico-trabalhando-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>Reparo de placa lógica: quando vale a pena</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/macbook-molhou-recuperacao-placa-logica"><img src="../assets/img/blog-macbook-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>MacBook molhou: recuperação da placa</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/iphone-caiu-na-agua-o-que-fazer"><img src="../assets/img/blog-molhado-aberto-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPhone caiu na água: o que fazer agora</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li></ul>
         </div>
       </aside>
     </div>
@@ -389,6 +422,7 @@ body{
     </div>
   </footer>
 
+<!--ax:bar--><div class="ax-bar"><a href="/orcamento" data-orc data-orc-prob="Não carrega" data-orc-dev="ipad" class="ax-btn ax-btn-y">Pedir orçamento</a><a href="https://wa.me/5521960147576?text=Olá!%20Meu%20iPad%20não%20liga%20e%20gostaria%20de%20um%20diagnóstico." target="_blank" rel="noopener" class="ax-btn ax-btn-g" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div><!--/ax:bar-->
   <div class="wa-wrap" id="waWrap">
     <div class="wa-menu" id="waMenu">
       <a href="https://wa.me/5521988476695?text=Olá!%20Somos%20lojistas." target="_blank" rel="noopener" class="wa-opt">
@@ -406,6 +440,6 @@ body{
 
   <script src="../assets/js/main.js?v=5"></script>
   <script src="../assets/js/glass.js?v=1" defer></script>
-  <script src="../assets/js/orcamento.js?v=6" defer></script>
+  <script src="../assets/js/orcamento.js?v=7" defer></script>
 </body>
 </html>

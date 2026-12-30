@@ -1761,3 +1761,136 @@ html body .ib-hours li b{font-weight:500;color:var(--r-text);white-space:nowrap}
   html body .btn-nav{font-size:11.5px!important;padding:8px 14px!important}
   html.lg body .navbar .nav-wrap{padding:0 8px 0 14px!important}
 }
+
+/* =========================================================
+   BLOG · modelo de artigo (Fase 0) — body.ax
+   Resposta rápida, sumário, onde fazer, perguntas, leia também
+   e barra fixa no celular. Botões quadrados arredondados.
+   ========================================================= */
+html body.ax .ax-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 18px;border-radius:12px;font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap;transition:filter .2s,transform .2s}
+html body.ax .ax-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+html body.ax .ax-btn-y{background:var(--r-y);color:var(--r-y-ink)!important}
+html body.ax .ax-btn-g{background:#25D366;color:#fff!important}
+
+/* Resposta rápida */
+html body.ax .ax-tldr{max-width:760px;background:var(--r-card);border:1px solid var(--r-y-line);border-left:3px solid var(--r-y);border-radius:14px;padding:18px 20px;margin:4px 0 28px}
+html body.ax .ax-tldr-t{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--r-y);margin:0 0 10px}
+html body.ax .ax-tldr ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+html body.ax .ax-tldr li{position:relative;padding-left:20px;font-size:15.5px;line-height:1.55;color:var(--r-text)}
+html body.ax .ax-tldr li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--r-y)}
+html body.ax .ax-tldr li strong{font-weight:600}
+html body.ax .ax-tldr-b{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+
+/* Sumário recolhível */
+html body.ax .ax-toc{background:var(--r-card);border:1px solid var(--r-line);border-radius:14px;margin:0 0 28px;overflow:hidden}
+html body.ax .ax-toc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;font-size:15px;font-weight:500;color:var(--r-text)}
+html body.ax .ax-toc summary::-webkit-details-marker{display:none}
+html body.ax .ax-toc summary span{font-size:13px;font-weight:400;color:var(--r-faint)}
+html body.ax .ax-toc summary::after{content:"+";font-size:20px;line-height:1;color:var(--r-y);margin-left:auto}
+html body.ax .ax-toc[open] summary::after{content:"–"}
+html body.ax .ax-toc ol{margin:0!important;padding:0 18px 14px 38px!important;border-top:1px solid var(--r-line)}
+html body.ax .ax-toc li{font-size:14.5px!important;line-height:1.45!important;margin:10px 0 0!important}
+html body.ax .ax-toc a{color:var(--r-muted);text-decoration:none}
+html body.ax .ax-toc a:hover{color:var(--r-y)}
+html body.ax .article-body h2[id]{scroll-margin-top:96px}
+
+/* Onde fazer esse reparo */
+html body.ax .ax-onde{margin:44px 0 0;padding-top:8px}
+html body.ax .ax-links{list-style:none!important;margin:16px 0!important;padding:0!important;border-top:1px solid var(--r-line)}
+html body.ax .ax-links li{margin:0!important;border-bottom:1px solid var(--r-line)}
+html body.ax .ax-links a{display:grid;grid-template-columns:1fr 16px;gap:2px 12px;padding:14px 2px;text-decoration:none}
+html body.ax .ax-links a::after{content:"›";grid-column:2;grid-row:1/3;align-self:center;font-size:22px;color:var(--r-y)}
+html body.ax .ax-links b{font-size:16px;font-weight:500;color:var(--r-text)}
+html body.ax .ax-links span{font-size:13.5px;color:var(--r-faint)}
+html body.ax .ax-fatos{font-size:13.5px!important;color:var(--r-faint)!important;line-height:1.6!important}
+
+/* Perguntas frequentes */
+html body.ax .ax-faq{margin-top:40px}
+html body.ax .ax-faq details{border-bottom:1px solid var(--r-line)}
+html body.ax .ax-faq details:first-of-type{border-top:1px solid var(--r-line)}
+html body.ax .ax-faq summary{list-style:none;cursor:pointer;display:flex;gap:14px;justify-content:space-between;align-items:flex-start;padding:16px 2px;font-size:16px;font-weight:500;line-height:1.4;color:var(--r-text)}
+html body.ax .ax-faq summary::-webkit-details-marker{display:none}
+html body.ax .ax-faq summary::after{content:"+";flex:none;font-size:20px;line-height:1.1;color:var(--r-y)}
+html body.ax .ax-faq details[open] summary::after{content:"–"}
+html body.ax .ax-faq details p{margin:0 0 16px!important;padding-right:24px}
+
+/* Leia também — lista, sem cards */
+html body.ax .ax-rel{margin-top:40px}
+html body.ax .ax-rel-list{list-style:none!important;margin:0!important;padding:0!important}
+html body.ax .ax-rel-list li{margin:0!important;border-bottom:1px solid var(--r-line)}
+html body.ax .ax-rel-list a{display:grid;grid-template-columns:56px 1fr 12px;gap:14px;align-items:center;padding:12px 0;text-decoration:none}
+html body.ax .ax-rel-list img{width:56px;height:56px;border-radius:10px;object-fit:cover;display:block}
+html body.ax .ax-rel-list span{font-size:15px;font-weight:500;line-height:1.35;color:var(--r-text)}
+html body.ax .ax-rel-list i{font-size:11px;color:var(--r-faint)}
+html body.ax .ax-rel-side a{grid-template-columns:44px 1fr 10px;gap:12px;padding:10px 0}
+html body.ax .ax-rel-side img{width:44px;height:44px}
+html body.ax .ax-rel-side span{font-size:13.5px}
+html body.ax .ax-rel-side li:last-child{border-bottom:0}
+
+/* Barra fixa: só no celular */
+html body.ax .ax-bar{display:none}
+
+@media (min-width:901px){
+  html body.ax .ax-rel{display:none}   /* no computador, a barra lateral já mostra */
+}
+@media (max-width:768px){
+  html body.ax .article-header{padding:16px 0 20px!important}
+  html body.ax .article-header h1{font-size:clamp(1.75rem,8vw,2.2rem)!important;line-height:1.12!important;margin-bottom:12px!important}
+  html body.ax .article-meta{gap:4px 14px!important;margin-bottom:18px!important;font-size:13px!important}
+  html body.ax .article-meta span:first-child{flex-basis:100%}
+  html body.ax .article-hero-img{aspect-ratio:16/9!important;margin-bottom:24px!important}
+  html body.ax img.ax-hero{max-height:42vh;width:100%;object-fit:cover}
+  html body.ax .ax-tldr{padding:16px;margin-bottom:22px}
+  html body.ax .ax-tldr li{font-size:15px}
+  html body.ax .ax-tldr-b .ax-btn{flex:1}
+  html body.ax .ax-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:850;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,22,27,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--r-line-2)}
+  html body.ax .ax-bar .ax-btn{flex:1;height:48px}
+  html body.ax .ax-bar .ax-btn-g{flex:0 0 auto}
+  html body.ax .wa-wrap{display:none!important}
+  html body.ax .footer{padding-bottom:76px!important}
+  html body.ax .cta-banner{margin-bottom:40px!important}
+}
+
+/* =========================================================
+   BLOG · listagem em lista agrupada por aparelho — body.bl
+   ========================================================= */
+html body.bl .bl-wrap{max-width:820px;padding-bottom:72px}
+html body.bl .bl-nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 8px;padding:2px 0 10px}
+html body.bl .bl-nav::-webkit-scrollbar{display:none}
+html body.bl .bl-nav a{flex:none;height:38px;display:inline-flex;align-items:center;padding:0 14px;border-radius:10px;background:var(--r-card);border:1px solid var(--r-line-2);color:var(--r-text);font-size:14px;font-weight:500;text-decoration:none}
+html body.bl .bl-nav a:hover{border-color:var(--r-y-line);color:var(--r-y)}
+html body.bl .bl-grupo{scroll-margin-top:96px;margin-top:28px}
+html body.bl .bl-grupo h2{font-size:13px!important;font-weight:500!important;letter-spacing:.08em!important;text-transform:uppercase;color:var(--r-faint)!important;margin:0 0 4px}
+html body.bl .bl-list{list-style:none;margin:0;padding:0}
+html body.bl .bl-list li{border-bottom:1px solid var(--r-line)}
+html body.bl .bl-item{display:grid;grid-template-columns:72px 1fr 12px;gap:16px;align-items:center;padding:16px 0;text-decoration:none;color:var(--r-text)}
+html body.bl .bl-item img{width:72px;height:72px;border-radius:12px;object-fit:cover;display:block}
+html body.bl .bl-txt{display:flex;flex-direction:column;gap:4px;min-width:0}
+html body.bl .bl-txt b{font-size:17px;font-weight:500;line-height:1.3;letter-spacing:-.01em}
+html body.bl .bl-txt small{font-size:14px;line-height:1.45;color:var(--r-muted)}
+html body.bl .bl-min{font-size:12.5px;color:var(--r-faint)}
+html body.bl .bl-tag{align-self:flex-start;font-style:normal;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#F43F5E;padding:2px 7px;border-radius:6px}
+html body.bl .bl-item i{font-size:12px;color:var(--r-faint)}
+html body.bl .bl-item:hover b{color:var(--r-y)}
+html body.bl .bl-fim{margin-top:32px;font-size:14.5px;color:var(--r-muted);line-height:1.6}
+html body.bl .bl-fim a{color:var(--r-y)}
+@media (max-width:768px){
+  html body.bl .blog-hero{padding-bottom:20px!important}
+  html body.bl .blog-hero p{font-size:15px!important}
+  html body.bl .bl-item{grid-template-columns:64px 1fr 10px;gap:14px;padding:14px 0}
+  html body.bl .bl-item img{width:64px;height:64px}
+  html body.bl .bl-txt b{font-size:16px}
+  html body.bl .bl-txt small{font-size:13.5px}
+}
+
+/* Páginas de serviço → guias do blog (lista, sem cards) */
+html body .dp-guias h2{font-size:clamp(1.5rem,2.6vw,2rem)!important;color:var(--r-text)!important;margin:0 0 6px}
+html body .dp-guias p{color:var(--r-muted);margin:0 0 16px}
+html body .dp-guias ul{list-style:none;margin:0;padding:0;max-width:720px;border-top:1px solid var(--r-line)}
+html body .dp-guias li{border-bottom:1px solid var(--r-line)}
+html body .dp-guias li a{display:grid;grid-template-columns:56px 1fr 12px;gap:14px;align-items:center;padding:12px 0;text-decoration:none}
+html body .dp-guias img{width:56px;height:56px;border-radius:10px;object-fit:cover;display:block}
+html body .dp-guias span{font-size:16px;font-weight:500;color:var(--r-text)}
+html body .dp-guias i{font-size:11px;color:var(--r-faint)}
+html body .dp-guias li a:hover span{color:var(--r-y)}
+html body .dp-guias-all{display:inline-flex;align-items:center;height:44px;padding:0 18px;margin-top:18px;border-radius:12px;border:1px solid var(--r-line-2);background:rgba(255,255,255,.05);color:var(--r-text)!important;font-size:14px;font-weight:500;text-decoration:none}

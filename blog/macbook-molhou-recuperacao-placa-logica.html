@@ -13,7 +13,7 @@
   <meta property="og:title" content="MacBook Molhado: O Protocolo Completo de Recuperação de Placa Lógica" />
   <meta property="og:description" content="Líquido no MacBook é emergência. A velocidade e a técnica nos primeiros 30 minutos definem se a placa sobrevive. Conheça o protocolo que usamos no lab." />
   <meta property="og:url" content="https://vitorisolder.com/blog/macbook-molhou-recuperacao-placa-logica" />
-  <meta property="og:image" content="https://vitorisolder.com/assets/img/laboratorioflash.jpg" />
+  <meta property="og:image" content="https://vitorisolder.com/assets/img/blog-macbook.jpg" />
   <meta property="article:author" content="Vitor Hugo" />
   <meta property="article:published_time" content="2025-07-15" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,7 +22,6 @@
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-JFD0B4B629');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="../assets/css/style.css?v=25" />
   <style>
@@ -114,21 +113,21 @@ body{
   </style>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/refine.css?v=39" />
+  <link rel="stylesheet" href="../assets/css/refine.css?v=40" />
   <link rel="stylesheet" href="../assets/css/glass.css?v=3" />
   <script type="application/ld+json" data-ld="pagina">
 [
  {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "MacBook Molhado: O Protocolo Completo de Recuperação de Placa Lógica que Usamos no Lab",
+  "headline": "MacBook molhou: como recuperamos a placa lógica",
   "description": "Líquido no MacBook é emergência. A velocidade e a técnica nos primeiros 30 minutos definem se a placa sobrevive. Conheça o protocolo de recuperação que usamos no lab iSolder.",
   "datePublished": "2025-07-15",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-30",
   "inLanguage": "pt-BR",
   "mainEntityOfPage": "https://vitorisolder.com/blog/macbook-molhou-recuperacao-placa-logica",
   "url": "https://vitorisolder.com/blog/macbook-molhou-recuperacao-placa-logica",
-  "image": "https://vitorisolder.com/assets/img/laboratorioflash.jpg",
+  "image": "https://vitorisolder.com/assets/img/blog-macbook.jpg",
   "author": {
    "@type": "Person",
    "name": "Vitor Hugo",
@@ -164,11 +163,49 @@ body{
     "item": "https://vitorisolder.com/blog/macbook-molhou-recuperacao-placa-logica"
    }
   ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Derrubei líquido no MacBook. O que faço agora?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Desligue segurando o botão de energia, tire o carregador, vire o MacBook aberto de cabeça para baixo em formato de tenda e não tente religar. Quanto antes ele chegar ao laboratório, maior a chance de recuperar a placa."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Meu MacBook molhou mas está funcionando. Preciso levar?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Sim. Os resíduos do líquido continuam oxidando a placa e podem causar curto dias depois. Uma limpeza preventiva costuma sair muito mais barata que o reparo de um curto."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Vou perder meus dados?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Na maioria dos casos, não: o reparo corrige os componentes danificados e mantém a placa original. Nos Macs com Apple Silicon, o armazenamento é soldado na placa, por isso trocar a placa inteira significa perder o que não estava em backup."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Posso enviar o MacBook pelos Correios?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Pode, desde que esteja desligado e bem embalado. Fale com a gente pelo WhatsApp antes de enviar ou veja o passo a passo na página Enviar seu aparelho."
+    }
+   }
+  ]
  }
 ]
   </script>
 </head>
-<body>
+<body class="ax">
 
   <nav class="navbar" id="navbar">
     <div class="nav-wrap">
@@ -201,16 +238,17 @@ body{
   <section class="article-header">
     <div class="container">
       <span class="article-cat">Reparo de Placa</span>
-      <h1>MacBook Molhado: O Protocolo Completo de Recuperação de Placa Lógica que Usamos no Lab</h1>
+      <h1>MacBook molhou: como recuperamos a placa lógica</h1>
       <div class="article-meta">
         <span><i class="fa-solid fa-user"></i> Vitor Hugo — Fundador & Técnico Especialista</span>
         <span><i class="fa-regular fa-calendar"></i> Julho de 2025</span>
         <span><i class="fa-regular fa-clock"></i> 8 minutos de leitura</span>
       </div>
-    </div>
+    <!--ax:tldr--><div class="ax-tldr"><p class="ax-tldr-t">Resposta rápida</p><ul><li><strong>Desligue na hora</strong> (segure o botão de energia) e não tente religar para testar.</li><li>Desconecte o carregador e deixe o MacBook aberto, de cabeça para baixo, em formato de tenda.</li><li>Leve ao laboratório o quanto antes: a oxidação continua mesmo com o Mac desligado.</li><li>Na maioria dos casos dá para recuperar a placa e manter os dados.</li></ul><div class="ax-tldr-b"><a href="/orcamento" data-orc data-orc-prob="Molhou" data-orc-dev="macbook" class="ax-btn ax-btn-y">Pedir orçamento</a><a href="https://wa.me/5521960147576?text=Meu%20MacBook%20molhou%20e%20preciso%20de%20ajuda%20urgente." target="_blank" rel="noopener" class="ax-btn ax-btn-g"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div></div><!--/ax:tldr-->
+                        </div>
     <div class="container">
       <div class="article-hero-img">
-        <img src="../assets/img/blog-macbook.jpg" alt="MacBook em recuperação no laboratório iSolder" loading="lazy" />
+        <img class="ax-hero" fetchpriority="high" src="../assets/img/blog-macbook.webp" alt="MacBook em recuperação no laboratório iSolder" />
       </div>
     </div>
   </section>
@@ -218,7 +256,8 @@ body{
   <div class="container">
     <div class="article-layout">
       <article class="article-body">
-
+      <!--ax:toc--><details class="ax-toc"><summary>Neste artigo <span>4 tópicos</span></summary><ol><li><a href="#por-que-o-liquido-destroi-a-placa-logica">Por que o líquido destrói a placa lógica</a></li><li><a href="#o-protocolo-de-recuperacao-da-isolder">O protocolo de recuperação da iSolder</a></li><li><a href="#taxa-de-sucesso-e-o-que-determina-o-resultado">Taxa de sucesso e o que determina o resultado</a></li><li><a href="#recebemos-macbooks-de-todo-o-brasil">Recebemos MacBooks de todo o Brasil</a></li><li><a href="#perguntas">Perguntas frequentes</a></li></ol></details><!--/ax:toc-->
+                              
         <p>É uma das situações mais angustiantes para qualquer usuário de Mac: você derruba um copo de água, café ou suco sobre o teclado e vê o MacBook reagir de maneiras imprevisíveis — e então desligar. O coração afunda.</p>
 
         <p>A boa notícia é que <strong>a maioria dos MacBooks molhados pode ser recuperada</strong> — desde que a resposta seja rápida e técnica. O que define se uma placa lógica sobrevive ao dano por líquido não é apenas a quantidade de líquido — é o que você faz nos primeiros 30 minutos.</p>
@@ -227,7 +266,7 @@ body{
           <p><strong>Se o seu MacBook acabou de molhar:</strong> Desligue imediatamente. Pressione e segure o botão de energia até desligar. Não tente religar para "ver se funciona". Vire o MacBook de cabeça para baixo em formato de tenda e venha ao lab o mais rápido possível.</p>
         </div>
 
-        <h2>Por que o líquido destrói a placa lógica</h2>
+        <h2 id="por-que-o-liquido-destroi-a-placa-logica">Por que o líquido destrói a placa lógica</h2>
 
         <p>A placa lógica de um MacBook opera em tensões muito baixas — componentes críticos como o processador, chips de memória e controladores trabalham entre 0,7V e 3,3V. Nesse ambiente de baixa tensão, qualquer condutor estranho entre os pinos de um componente causa curto-circuito instantâneo.</p>
 
@@ -245,7 +284,7 @@ body{
 
         <p>Isso explica por que alguns MacBooks "molhados" são trazidos ao lab funcionando — e param de funcionar dois dias depois. O dano não é imediato em alguns casos; é progressivo.</p>
 
-        <h2>O protocolo de recuperação da iSolder</h2>
+        <h2 id="o-protocolo-de-recuperacao-da-isolder">O protocolo de recuperação da iSolder</h2>
 
         <h3>Fase 1 — Recepção e triagem (0–15 minutos)</h3>
 
@@ -283,7 +322,7 @@ body{
         <ul>
           <li><strong>Capacitores de filtro em curto</strong> — os mais comuns; causados por corrente excessiva durante o líquido. Substituição simples e de alta taxa de sucesso.</li>
           <li><strong>MOSFETs de proteção danificados</strong> — ficam em modo de condução contínua após o curto. Requerem substituição e recalibração do rail.</li>
-          <li><strong>Chip de gerenciamento de energia (SMC/ISL)</strong> — nos casos mais graves, o controlador principal de energia sofre dano. Substituição requer rebalagem e reprogramação.</li>
+          <li><strong>Chips de gerenciamento de energia (PMIC)</strong> — nos casos mais graves, o controlador de energia sofre dano. Nos Macs Intel, isso pode envolver também o controlador SMC; nos Macs com Apple Silicon (M1 em diante), essa função fica integrada a outros chips da placa. A substituição exige reballing e, em alguns modelos, reprogramação.</li>
           <li><strong>Trilhas corroídas</strong> — em casos de exposição prolongada ao líquido, as trilhas de cobre podem se romper. Reparamos com jumpers de fio de 0,1mm soldados sob microscópio.</li>
         </ul>
 
@@ -300,7 +339,7 @@ body{
           <li>Teste de teclado e trackpad</li>
         </ol>
 
-        <h2>Taxa de sucesso e o que determina o resultado</h2>
+        <h2 id="taxa-de-sucesso-e-o-que-determina-o-resultado">Taxa de sucesso e o que determina o resultado</h2>
 
         <p>MacBooks trazidos ao lab nas primeiras horas após o contato com líquido têm taxa de recuperação significativamente maior do que aparelhos que chegam dias depois — ou que foram religados repetidamente pelo proprietário após molhar.</p>
 
@@ -314,14 +353,17 @@ body{
         </ul>
 
         <div class="callout">
-          <p><strong>Sobre o seguro Apple Care+:</strong> A Apple cobre dano por líquido no Apple Care+, mas a cobertura tem uma taxa de serviço e, dependendo da extensão do dano, pode resultar em troca por aparelho refurbished — o que significa perda dos dados. O reparo de placa preserva o aparelho original e os dados sem troca.</p>
+          <p><strong>E o AppleCare+?</strong> Se o seu Mac tem AppleCare+, o dano acidental por líquido tem cobertura mediante taxa de serviço — vale consultar a Apple. Sem AppleCare+, a solução oficial costuma ser a troca da placa lógica inteira. Nos Macs com Apple Silicon, o armazenamento fica soldado na placa: trocar a placa significa perder os dados que não estavam em backup. O reparo de placa corrige os componentes danificados e mantém a placa original.</p>
         </div>
 
-        <h2>Recebemos MacBooks de todo o Brasil</h2>
+        <h2 id="recebemos-macbooks-de-todo-o-brasil">Recebemos MacBooks de todo o Brasil</h2>
 
         <p>Se você está fora do Rio de Janeiro, o envio via SEDEX é viável — contanto que o MacBook esteja corretamente embalado e desligado. Entre em contato pelo WhatsApp antes de enviar para receber as instruções de embalagem segura. O tempo entre o dano e o envio impacta o resultado, então não adie a decisão.</p>
 
-      </article>
+      <!--ax:onde--><section class="ax-onde" aria-labelledby="onde-fazer"><h2 id="onde-fazer">Onde fazer esse reparo</h2><p><strong>Em Itaguaí (RJ):</strong> Rua Dr. Monteiro Mendes, 67, Sala 204, Centro — perto de quem vem de Seropédica, Mangaratiba, Angra dos Reis e de toda a Costa Verde. <strong>De qualquer lugar do Brasil:</strong> envie pelos Correios e acompanhe cada etapa pelo link do reparo.</p><ul class="ax-links"><li><a href="/macbook"><b>Reparo de MacBook</b><span>Serviços, modelos atendidos e perguntas frequentes</span></a></li><li><a href="/enviar"><b>Enviar pelos Correios</b><span>Passo a passo de embalagem e endereço</span></a></li><li><a href="/orcamento" data-orc data-orc-prob="Molhou" data-orc-dev="macbook"><b>Orçamento rápido</b><span>Leva 30 segundos; resposta no mesmo dia</span></a></li></ul><p class="ax-fatos">Atendimento pelo WhatsApp 24 horas · Garantia de 6 meses · Pix com 5% de desconto ou até 12x no cartão · +10 mil reparos</p></section><!--/ax:onde-->
+      <!--ax:faq--><section class="ax-faq"><h2 id="perguntas">Perguntas frequentes</h2><details><summary>Derrubei líquido no MacBook. O que faço agora?</summary><p>Desligue segurando o botão de energia, tire o carregador, vire o MacBook aberto de cabeça para baixo em formato de tenda e não tente religar. Quanto antes ele chegar ao laboratório, maior a chance de recuperar a placa.</p></details><details><summary>Meu MacBook molhou mas está funcionando. Preciso levar?</summary><p>Sim. Os resíduos do líquido continuam oxidando a placa e podem causar curto dias depois. Uma limpeza preventiva costuma sair muito mais barata que o reparo de um curto.</p></details><details><summary>Vou perder meus dados?</summary><p>Na maioria dos casos, não: o reparo corrige os componentes danificados e mantém a placa original. Nos Macs com Apple Silicon, o armazenamento é soldado na placa, por isso trocar a placa inteira significa perder o que não estava em backup.</p></details><details><summary>Posso enviar o MacBook pelos Correios?</summary><p>Pode, desde que esteja desligado e bem embalado. Fale com a gente pelo WhatsApp antes de enviar ou veja o passo a passo na página Enviar seu aparelho.</p></details></section><!--/ax:faq-->
+      <!--ax:rel--><section class="ax-rel"><h2 id="leia-tambem">Leia também</h2><ul class="ax-rel-list"><li><a href="/blog/reparo-de-placa-logica-iphone-macbook-microssoldagem"><img src="../assets/img/blog-tecnico-trabalhando-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>Reparo de placa lógica: quando vale a pena</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/iphone-caiu-na-agua-o-que-fazer"><img src="../assets/img/blog-molhado-aberto-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPhone caiu na água: o que fazer agora</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/ipad-nao-liga-falha-chip-carga-hydra"><img src="../assets/img/blog-ipad-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPad não liga nem carrega: chip Hydra</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li></ul></section><!--/ax:rel-->
+    </article>
 
       <aside class="article-sidebar">
         <div class="sidebar-card">
@@ -333,18 +375,7 @@ body{
         </div>
         <div class="sidebar-card">
           <h5>Leia também</h5>
-          <a href="/blog/troca-de-vidro-apple-watch-preserva-tela-oled" class="related-post">
-            <div class="related-thumb">
-              <img src="../assets/img/blog-watch.jpg" alt="Apple Watch" loading="lazy" />
-            </div>
-            <span>Troca de Vidro Apple Watch: OLED Original</span>
-          </a>
-          <a href="/blog/ipad-nao-liga-falha-chip-carga-hydra" class="related-post">
-            <div class="related-thumb">
-              <img src="../assets/img/blog-ipad.jpg" alt="iPad não liga" loading="lazy" />
-            </div>
-            <span>iPad Não Liga: Chip de Carga Hydra</span>
-          </a>
+          <ul class="ax-rel-list ax-rel-side"><li><a href="/blog/reparo-de-placa-logica-iphone-macbook-microssoldagem"><img src="../assets/img/blog-tecnico-trabalhando-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>Reparo de placa lógica: quando vale a pena</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/iphone-caiu-na-agua-o-que-fazer"><img src="../assets/img/blog-molhado-aberto-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPhone caiu na água: o que fazer agora</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/ipad-nao-liga-falha-chip-carga-hydra"><img src="../assets/img/blog-ipad-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPad não liga nem carrega: chip Hydra</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li></ul>
         </div>
       </aside>
     </div>
@@ -414,6 +445,7 @@ body{
     </div>
   </footer>
 
+<!--ax:bar--><div class="ax-bar"><a href="/orcamento" data-orc data-orc-prob="Molhou" data-orc-dev="macbook" class="ax-btn ax-btn-y">Pedir orçamento</a><a href="https://wa.me/5521960147576?text=Meu%20MacBook%20molhou%20e%20preciso%20de%20ajuda%20urgente." target="_blank" rel="noopener" class="ax-btn ax-btn-g" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div><!--/ax:bar-->
   <div class="wa-wrap" id="waWrap">
     <div class="wa-menu" id="waMenu">
       <a href="https://wa.me/5521988476695?text=Olá!%20Somos%20lojistas." target="_blank" rel="noopener" class="wa-opt">
@@ -431,6 +463,6 @@ body{
 
   <script src="../assets/js/main.js?v=5"></script>
   <script src="../assets/js/glass.js?v=1" defer></script>
-  <script src="../assets/js/orcamento.js?v=6" defer></script>
+  <script src="../assets/js/orcamento.js?v=7" defer></script>
 </body>
 </html>
