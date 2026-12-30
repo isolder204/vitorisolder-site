@@ -351,7 +351,7 @@ html body .wa-btn{box-shadow:0 12px 28px -12px rgba(37,211,102,.6)!important}
   /* Hero */
   html body .hero-title{font-size:clamp(2.35rem,11vw,3.1rem)!important;letter-spacing:-.045em!important}
   html body .hero-sub{font-size:15px!important}
-  html body .hero-stats-bar span:not(:first-child){display:none!important}
+  html body .hero-stats-bar span:nth-child(3){display:none!important}
   html body .hero-stats-bar{margin-bottom:22px!important}
 
   /* Serviços: título e seta, sem quebra de palavra */
@@ -1701,3 +1701,63 @@ html body .br-falta a{display:inline-flex;align-items:center;gap:6px;color:var(-
 html body .br-falta a i{font-size:12px;transition:transform .2s}html body .br-falta a:hover i{transform:translateX(3px)}
 @media (max-width:900px){html body .br-falta{margin-top:-8px!important;justify-content:center;text-align:center}}
 @media (max-width:900px){html body .br-grid{row-gap:16px!important}html body .br-falta{margin-top:0!important}}
+
+
+/* =========================================================
+   v35 — Escala desktop mais "fina" (menos zoom) + barra do hero minimalista
+   ========================================================= */
+html body .hero-stats-bar{
+  font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace!important;
+  font-size:10.5px!important;letter-spacing:.14em!important;font-weight:400!important;
+  color:rgba(243,244,246,.5)!important;
+  padding-bottom:12px!important;margin-bottom:30px!important;
+  border-bottom:1px solid rgba(255,255,255,.12)!important;
+}
+html body .hero-stats-bar span,html body .hero-stats-bar strong{font-family:inherit!important;font-size:inherit!important;letter-spacing:inherit!important}
+html body .hero-stats-bar span{border-right:0!important;padding-right:0!important;margin-right:0!important}
+html body .hero-stats-bar strong{color:#fff!important;font-weight:600!important}
+@media (min-width:1025px){
+  html{font-size:14.5px}
+  html body .container{max-width:1120px!important}
+  html.lg body .navbar .nav-wrap{max-width:1080px!important;height:52px!important;min-height:0!important}
+  html.lg body nav.navbar.scrolled .nav-wrap{height:48px!important}
+  html.lg body .navbar .nav-wrap .logo-img{height:40px!important;width:auto!important}
+  html body .nav-links a{font-size:12.5px!important}
+  html body .btn-nav{font-size:11.5px!important;padding:8px 16px!important}
+  html body .hero-inner{max-width:1120px!important;padding:0 20px!important;margin:0 auto!important}
+  html body .hero-title{font-size:clamp(2.5rem,3.7vw,3.6rem)!important;margin-bottom:20px!important}
+  html body .hero-sub{font-size:14.5px!important;max-width:440px!important}
+  html body .hero-btns .btn-lg{padding:11px 24px!important;font-size:12px!important}
+  html body .hero-ship{font-size:12.5px!important}
+  html body .lab-title,
+  html body .svc-list-title,
+  html body .ra2-title,
+  html body .yos-title,
+  html body .cta-final-title{font-size:clamp(1.9rem,2.5vw,2.35rem)!important}
+}
+
+@media (max-width:768px){
+  html body .hero-stats-bar{font-size:9.5px!important;letter-spacing:.08em!important;gap:5px!important;margin-bottom:22px!important}
+}
+
+/* Bloco de horário (contato) */
+html body .ib-24{display:inline-flex;align-items:center;gap:6px;margin:2px 0 12px;padding:4px 10px;border-radius:8px;
+  background:rgba(255,213,0,.1);border:1px solid rgba(255,213,0,.28);color:var(--r-y);font-size:12px;font-weight:500;white-space:nowrap}
+html body .ib-24 i{font-size:13px}
+html body .ib-hours{list-style:none;margin:0;padding:0;display:grid;gap:6px;min-width:170px}
+html body .ib-hours li{display:flex;justify-content:space-between;gap:14px;font-size:13.5px;line-height:1.4}
+html body .ib-hours li span{color:var(--r-muted)}
+html body .ib-hours li b{font-weight:500;color:var(--r-text);white-space:nowrap}
+
+/* Mapa e cartão de endereço com a mesma altura */
+@media (min-width:769px){
+  html body .canal-map{overflow:visible!important;box-shadow:none!important;border-radius:0!important}
+  html body .canal-map iframe{height:100%!important;min-height:340px;align-self:stretch;display:block}
+}
+
+/* Tablet (iPad): menu cabe inteiro na barra */
+@media (min-width:769px) and (max-width:1024px){
+  html body .nav-links a{font-size:12.5px!important;padding:8px 8px!important}
+  html body .btn-nav{font-size:11.5px!important;padding:8px 14px!important}
+  html.lg body .navbar .nav-wrap{padding:0 8px 0 14px!important}
+}
