@@ -9,6 +9,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WA = 'https://wa.me/5521960147576?text='
 
 POSTS = {
+ 'iphone-nao-carrega-o-que-fazer': dict(
+  curto='iPhone não carrega: cabo, conector ou placa?', thumb='blog-placa-iphone-defeito.jpg'),
  'iphone-caiu-na-agua-o-que-fazer': dict(
   curto='iPhone caiu na água: o que fazer agora', thumb='blog-molhado-aberto.jpg'),
  'troca-de-bateria-iphone-quando-trocar-e-como-funciona': dict(
@@ -26,6 +28,31 @@ POSTS = {
 }
 
 ART = {
+ 'iphone-nao-carrega-o-que-fazer': dict(
+  h1='iPhone não carrega: cabo, conector ou placa?',
+  dev='iphone', prob='Não carrega', svc=('/iphone', 'Reparo de iPhone'),
+  wa='Olá! Meu iPhone não está carregando e gostaria de um diagnóstico.',
+  tldr=[
+   'Comece pelo simples: <strong>outro cabo e outra fonte certificados</strong>, outra tomada e um reinício forçado.',
+   'Olhe o conector com uma lanterna: fiapos e poeira no fundo da porta são causa frequente de mau contato.',
+   'Carrega sem fio, mas não no cabo? O problema costuma estar no conector ou no <strong>chip que controla a porta (Hydra)</strong>.',
+   'Não carrega de jeito nenhum nem liga? É caso de bancada — e o diagnóstico é gratuito.',
+  ],
+  rel=['ipad-nao-liga-falha-chip-carga-hydra', 'troca-de-bateria-iphone-quando-trocar-e-como-funciona', 'iphone-caiu-na-agua-o-que-fazer'],
+  faq=[
+   ('Por que meu iPhone não está carregando?',
+    'As causas mais comuns são cabo ou fonte com defeito, sujeira no conector, umidade na porta, bateria em descarga profunda e falha no chip que controla a carga (Hydra). Teste outro cabo, outra fonte e outra tomada; se não resolver, o diagnóstico na bancada separa uma causa da outra.'),
+   ('Por que o iPhone para de carregar em 80%?',
+    'Na maioria das vezes é configuração: o Carregamento Otimizado segura a carga em 80% por um tempo e, nos iPhone 15 e posteriores, existe um limite de carga ajustável entre 80% e 100%, em Ajustes › Bateria › Saúde e Carregamento. Quando o iPhone está quente, o sistema também limita a carga acima de 80%.'),
+   ('O que significa “Este acessório pode não ser compatível”?',
+    'Que o iPhone não reconheceu o cabo. Pode ser um cabo sem certificação, sujeira nos contatos ou falha no chip que controla a porta. Se a mensagem aparece até com cabo original, vale um diagnóstico.'),
+   ('Posso limpar o conector do iPhone em casa?',
+    'Com cuidado: desligue o iPhone, ilumine a porta com uma lanterna e nunca use alfinete, clipe ou outro objeto de metal, que pode riscar os contatos ou causar curto. Se a sujeira estiver compactada no fundo, a limpeza segura é feita no laboratório, sob microscópio.'),
+   ('Trocar o conector ou o chip de carga apaga meus dados?',
+    'Não. O reparo é feito no conector ou na placa por microssoldagem, sem mexer no armazenamento. Fotos, apps e Face ID continuam como estavam.'),
+   ('Não moro em Itaguaí. Posso enviar o iPhone?',
+    'Pode. Recebemos aparelhos de todo o Brasil pelos Correios. Na página Enviar seu aparelho está o passo a passo de embalagem e o endereço; você acompanha cada etapa pelo link do reparo.'),
+  ]),
  'iphone-caiu-na-agua-o-que-fazer': dict(
   h1='iPhone caiu na água: o que fazer agora',
   dev='iphone', prob='Molhou', svc=('/iphone', 'Reparo de iPhone'),
@@ -75,7 +102,7 @@ ART = {
    'Na maioria dos reparos, <strong>seus dados continuam no aparelho</strong>.',
    'Nem tudo tem conserto: o diagnóstico vem antes, e você só aprova se fizer sentido.',
   ],
-  rel=['iphone-caiu-na-agua-o-que-fazer', 'macbook-molhou-recuperacao-placa-logica', 'ipad-nao-liga-falha-chip-carga-hydra'],
+  rel=['iphone-nao-carrega-o-que-fazer', 'iphone-caiu-na-agua-o-que-fazer', 'macbook-molhou-recuperacao-placa-logica'],
   faq=[
    ('Reparo de placa apaga meus dados?',
     'Na grande maioria dos casos, não. O chip de armazenamento continua na placa e não é acessado. O risco só existe quando o próprio chip de armazenamento é o componente com defeito — e nesse caso avisamos antes de qualquer procedimento.'),
@@ -138,7 +165,7 @@ ART = {
    'Não deixe dias na tomada esperando “reativar”: a bateria pode entrar em descarga profunda.',
    'Diagnóstico antes de qualquer custo; você só aprova se fizer sentido.',
   ],
-  rel=['reparo-de-placa-logica-iphone-macbook-microssoldagem', 'macbook-molhou-recuperacao-placa-logica', 'iphone-caiu-na-agua-o-que-fazer'],
+  rel=['iphone-nao-carrega-o-que-fazer', 'reparo-de-placa-logica-iphone-macbook-microssoldagem', 'macbook-molhou-recuperacao-placa-logica'],
   faq=[
    ('Por que meu iPad não liga nem carrega?',
     'As causas mais comuns são o chip de carga (Hydra), a bateria em descarga profunda, o conector ou o cabo e carregador. O diagnóstico com fonte de bancada separa uma coisa da outra.'),
@@ -298,7 +325,7 @@ if __name__ == '__main__':
 
 # ---------- Páginas de serviço → guias do blog ----------
 GUIAS = {
- 'iphone': ['iphone-caiu-na-agua-o-que-fazer', 'troca-de-bateria-iphone-quando-trocar-e-como-funciona', 'troca-de-vidro-iphone-preserva-tela-original', 'reparo-de-placa-logica-iphone-macbook-microssoldagem'],
+ 'iphone': ['iphone-caiu-na-agua-o-que-fazer', 'iphone-nao-carrega-o-que-fazer', 'troca-de-bateria-iphone-quando-trocar-e-como-funciona', 'troca-de-vidro-iphone-preserva-tela-original', 'reparo-de-placa-logica-iphone-macbook-microssoldagem'],
  'ipad': ['ipad-nao-liga-falha-chip-carga-hydra', 'reparo-de-placa-logica-iphone-macbook-microssoldagem'],
  'macbook': ['macbook-molhou-recuperacao-placa-logica', 'reparo-de-placa-logica-iphone-macbook-microssoldagem'],
  'watch': ['troca-de-vidro-apple-watch-preserva-tela-oled'],

@@ -30,6 +30,7 @@ Fatos principais:
 ## Guias técnicos
 
 - [iPhone caiu na água: o que fazer agora](https://vitorisolder.com/blog/iphone-caiu-na-agua-o-que-fazer): primeiros passos, o alerta "Líquido detectado no conector", por que não usar arroz (orientação também da Apple), resistência IP67/IP68 por modelo e o processo de recuperação no laboratório.
+- [iPhone não carrega: cabo, conector ou placa?](https://vitorisolder.com/blog/iphone-nao-carrega-o-que-fazer): testes para fazer em casa, o que significam as mensagens de carga (acessório incompatível, líquido detectado, carregamento em espera, parada em 80%), como separar conector, bateria e placa pelo sintoma e o chip de carga Hydra.
 - [Troca de bateria do iPhone: quando trocar e como funciona](https://vitorisolder.com/blog/troca-de-bateria-iphone-quando-trocar-e-como-funciona): como ver a saúde da bateria, sinais de troca, bateria inchada, como é a troca no laboratório e os planos Fix, Premium e Select.
 - [Troca de vidro do iPhone sem trocar a tela](https://vitorisolder.com/blog/troca-de-vidro-iphone-preserva-tela-original): quando dá para trocar só o vidro e manter o display OLED original, quando não dá, e como é o processo.
 - [Reparo de placa lógica: o que é e quando vale a pena](https://vitorisolder.com/blog/reparo-de-placa-logica-iphone-macbook-microssoldagem): microssoldagem em iPhone e MacBook, defeitos que têm solução e o que acontece com os dados.

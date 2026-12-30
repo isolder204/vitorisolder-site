@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="lg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iPhone Não Carrega: Cabo, Conector ou Placa? | Vitor iSolder</title>
+  <meta name="description" content="iPhone não carrega? Veja os testes que você pode fazer em casa, o que significam as mensagens de carga e quando o problema é o conector ou o chip Hydra." />
+  <link rel="canonical" href="https://vitorisolder.com/blog/iphone-nao-carrega-o-que-fazer" />
+  <link rel="icon" href="../assets/img/logo-icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/img/logo-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Vitor iSolder" />
+  <meta property="og:title" content="iPhone não carrega: como saber se é o cabo, o conector ou a placa" />
+  <meta property="og:description" content="Os testes que você faz em casa, o que cada mensagem de carga significa e como diagnosticamos conector e chip de carga (Hydra) na bancada." />
+  <meta property="og:url" content="https://vitorisolder.com/blog/iphone-nao-carrega-o-que-fazer" />
+  <meta property="og:image" content="https://vitorisolder.com/assets/img/blog-placa-iphone-defeito.jpg" />
+  <meta property="article:author" content="Vitor Hugo" />
+  <meta property="article:published_time" content="2026-12-30" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JFD0B4B629"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-JFD0B4B629');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=25" />
+  <style>
+:root{--y:#FFD500;--bk:#202020;--graph:#333533;--dust:#D6D6D6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background-color:#202020;color:#fff;font-family:'Inter',sans-serif;
+  background-image:
+    linear-gradient(rgba(51,53,51,0.18) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(51,53,51,0.18) 1px,transparent 1px),
+    linear-gradient(rgba(51,53,51,0.07) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(51,53,51,0.07) 1px,transparent 1px);
+  background-size:32px 32px,32px 32px,8px 8px,8px 8px;
+  background-attachment:fixed;
+}
+.logo-img{height:90px;width:auto;display:block;mix-blend-mode:screen;filter:brightness(1.15)}
+.logo-img-footer{height:120px}
+.navbar{padding:8px 0!important;background:#202020!important}
+.navbar.scrolled{padding:4px 0!important;background:rgba(32,32,32,0.96)!important;backdrop-filter:blur(16px)}
+@media(max-width:768px){
+  .nav-links,.nav-ctas{display:none!important}
+  .hamburger{display:block!important}
+  .nav-links.open{display:flex!important;flex-direction:column;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(32,32,32,0.98);align-items:center;justify-content:center;gap:40px;z-index:800}
+}
+.breadcrumb{padding:100px 0 0;font-size:.8rem;color:var(--dust)}
+.breadcrumb a{color:var(--dust);text-decoration:none;transition:color .2s}
+.breadcrumb a:hover{color:var(--y)}
+.breadcrumb span{margin:0 8px;opacity:.4}
+.article-header{padding:32px 0 56px}
+.article-cat{display:inline-block;margin-bottom:20px;padding:4px 12px;border-radius:100px;background:#FFD500;color:#080808;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;}
+.article-header h1{font-size:clamp(1.9rem,4vw,3rem);font-weight:900;line-height:1.1;letter-spacing:-.03em;color:#fff;margin-bottom:20px;max-width:800px;}
+.article-meta{display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:.78rem;color:rgba(255,255,255,.4);margin-bottom:32px;}
+.article-meta i{font-size:.65rem;color:#FFD500}
+.article-hero-img{width:100%;border-radius:16px;overflow:hidden;aspect-ratio:21/9;background:#1a1a1a;margin-bottom:64px;}
+.article-hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.article-layout{display:grid;grid-template-columns:1fr 280px;gap:64px;align-items:start;margin-bottom:80px;}
+.article-body{max-width:720px}
+.article-body h2{font-size:1.35rem;font-weight:800;letter-spacing:-.02em;color:#fff;margin:40px 0 16px;}
+.article-body h3{font-size:1.1rem;font-weight:700;color:#fff;margin:32px 0 12px;}
+.article-body p{font-size:.95rem;color:rgba(255,255,255,.62);line-height:1.9;margin-bottom:18px;}
+.article-body strong{color:#fff}
+.article-body ul,.article-body ol{padding-left:20px;margin-bottom:18px;}
+.article-body li{font-size:.95rem;color:rgba(255,255,255,.62);line-height:1.85;margin-bottom:8px;}
+.article-body li::marker{color:#FFD500}
+.article-img{width:100%;border-radius:14px;overflow:hidden;margin:32px 0;background:#1a1a1a}
+.article-img img{width:100%;display:block;object-fit:cover}
+.article-img figcaption{font-size:.75rem;color:rgba(255,255,255,.35);padding:10px 14px;font-style:italic}
+.callout{background:rgba(255,213,0,0.06);border:1px solid rgba(255,213,0,0.2);border-left:3px solid #FFD500;border-radius:0 12px 12px 0;padding:20px 24px;margin:28px 0;}
+.callout p{color:rgba(255,255,255,.75)!important;margin:0}
+.callout strong{color:#FFD500!important}
+.article-sidebar{}
+.sidebar-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:28px;margin-bottom:20px;}
+.sidebar-card h5{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:16px;}
+.sidebar-card p{font-size:.83rem;color:rgba(255,255,255,.5);line-height:1.7;margin-bottom:16px}
+.sidebar-wa{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;background:#25D366;color:#fff;font-size:.82rem;font-weight:700;text-decoration:none;transition:background .2s,transform .2s;}
+.sidebar-wa:hover{background:#1ebe5d;transform:translateY(-2px)}
+.sidebar-wa i{font-size:1rem}
+.related-post{display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:inherit;padding:12px 0;border-bottom:1px solid rgba(255,255,255,0.06);transition:opacity .2s;}
+.related-post:last-child{border-bottom:none;padding-bottom:0}
+.related-post:hover{opacity:.75}
+.related-thumb{width:52px;height:52px;border-radius:8px;overflow:hidden;flex-shrink:0;background:#1a1a1a}
+.related-thumb img{width:100%;height:100%;object-fit:cover}
+.related-post span{font-size:.8rem;color:rgba(255,255,255,.65);line-height:1.4;font-weight:600}
+.cta-banner{background:linear-gradient(135deg,rgba(255,213,0,0.08) 0%,rgba(255,213,0,0.03) 100%);border:1px solid rgba(255,213,0,0.2);border-radius:20px;padding:48px 52px;display:flex;align-items:center;justify-content:space-between;gap:32px;margin-bottom:80px;flex-wrap:wrap;}
+.cta-banner-text h3{font-size:1.6rem;font-weight:900;letter-spacing:-.02em;color:#fff;margin-bottom:8px;}
+.cta-banner-text h3 em{color:#FFD500;font-style:normal}
+.cta-banner-text p{font-size:.9rem;color:rgba(255,255,255,.5);line-height:1.7}
+.cta-banner-btn{display:inline-flex;align-items:center;gap:12px;padding:16px 32px;border-radius:14px;background:#25D366;color:#fff;font-size:.95rem;font-weight:700;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s,box-shadow .2s;}
+.cta-banner-btn:hover{background:#1ebe5d;transform:translateY(-2px);box-shadow:0 14px 40px rgba(37,211,102,0.35)}
+.cta-banner-btn i{font-size:1.1rem}
+.footer{background:#0e0e0e;border-top:1px solid rgba(255,255,255,0.07);padding:60px 0 0}
+.footer-inner{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:56px;margin-bottom:48px;align-items:start}
+.footer-brand .logo{margin-bottom:14px;display:inline-flex}
+.footer-brand>p{font-size:.84rem;color:rgba(255,255,255,0.45);line-height:1.75;max-width:300px;margin-bottom:0}
+.footer-social{display:flex;gap:10px;margin-top:20px}
+.footer-social a{width:38px;height:38px;border-radius:9px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;font-size:.95rem;color:rgba(255,255,255,0.6);transition:.2s;text-decoration:none}
+.footer-social a:hover{background:rgba(255,224,0,0.1);border-color:rgba(255,224,0,0.25);color:#FFE000}
+.footer-col h6{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:18px}
+.footer-col ul{display:flex;flex-direction:column;gap:10px;list-style:none;padding:0;margin:0}
+.footer-col a{font-size:.85rem;color:rgba(255,255,255,0.5);transition:color .2s;text-decoration:none}
+.footer-col a:hover{color:#FFE000}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.06);padding:20px 0}
+.footer-bottom-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.footer-bottom p{font-size:.75rem;color:rgba(255,255,255,0.35);margin:0}
+.footer-legal{display:flex;gap:20px;justify-content:center;padding:10px 0;margin-top:10px;border-top:1px solid rgba(255,255,255,.06)}
+.footer-legal a{font-size:.72rem;color:#a3a3a3;text-decoration:none;transition:color .2s}
+.footer-legal a:hover{color:#FFD500}
+@media(max-width:900px){.article-layout{grid-template-columns:1fr}.article-sidebar{display:none}.cta-banner{padding:32px}}
+@media(max-width:600px){.footer-inner{grid-template-columns:1fr}.cta-banner{flex-direction:column}}
+  </style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/refine.css?v=40" />
+  <link rel="stylesheet" href="../assets/css/glass.css?v=3" />
+  <script type="application/ld+json" data-ld="pagina">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "iPhone não carrega: cabo, conector ou placa?",
+  "description": "iPhone não carrega? Veja os testes que você pode fazer em casa, o que significam as mensagens de carga e quando o problema é o conector ou o chip Hydra.",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "inLanguage": "pt-BR",
+  "mainEntityOfPage": "https://vitorisolder.com/blog/iphone-nao-carrega-o-que-fazer",
+  "url": "https://vitorisolder.com/blog/iphone-nao-carrega-o-que-fazer",
+  "image": "https://vitorisolder.com/assets/img/blog-placa-iphone-defeito.jpg",
+  "author": {
+   "@type": "Person",
+   "name": "Vitor Hugo",
+   "jobTitle": "Fundador e técnico especialista em hardware Apple",
+   "worksFor": {
+    "@id": "https://vitorisolder.com/#empresa"
+   }
+  },
+  "publisher": {
+   "@id": "https://vitorisolder.com/#empresa"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Início",
+    "item": "https://vitorisolder.com/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Blog",
+    "item": "https://vitorisolder.com/blog"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "iPhone não carrega: cabo, conector ou placa?",
+    "item": "https://vitorisolder.com/blog/iphone-nao-carrega-o-que-fazer"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Por que meu iPhone não está carregando?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "As causas mais comuns são cabo ou fonte com defeito, sujeira no conector, umidade na porta, bateria em descarga profunda e falha no chip que controla a carga (Hydra). Teste outro cabo, outra fonte e outra tomada; se não resolver, o diagnóstico na bancada separa uma causa da outra."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Por que o iPhone para de carregar em 80%?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Na maioria das vezes é configuração: o Carregamento Otimizado segura a carga em 80% por um tempo e, nos iPhone 15 e posteriores, existe um limite de carga ajustável entre 80% e 100%, em Ajustes › Bateria › Saúde e Carregamento. Quando o iPhone está quente, o sistema também limita a carga acima de 80%."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "O que significa “Este acessório pode não ser compatível”?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Que o iPhone não reconheceu o cabo. Pode ser um cabo sem certificação, sujeira nos contatos ou falha no chip que controla a porta. Se a mensagem aparece até com cabo original, vale um diagnóstico."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Posso limpar o conector do iPhone em casa?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Com cuidado: desligue o iPhone, ilumine a porta com uma lanterna e nunca use alfinete, clipe ou outro objeto de metal, que pode riscar os contatos ou causar curto. Se a sujeira estiver compactada no fundo, a limpeza segura é feita no laboratório, sob microscópio."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Trocar o conector ou o chip de carga apaga meus dados?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Não. O reparo é feito no conector ou na placa por microssoldagem, sem mexer no armazenamento. Fotos, apps e Face ID continuam como estavam."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Não moro em Itaguaí. Posso enviar o iPhone?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Pode. Recebemos aparelhos de todo o Brasil pelos Correios. Na página Enviar seu aparelho está o passo a passo de embalagem e o endereço; você acompanha cada etapa pelo link do reparo."
+    }
+   }
+  ]
+ }
+]
+  </script>
+</head>
+<body class="ax">
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-wrap">
+      <a href="/" class="logo">
+        <img src="../assets/img/logo-icon.png" alt="Vitor iSolder" class="logo-img" />
+      </a>
+            <ul class="nav-links" id="navLinks">
+        <li><a href="/#reparos">Reparos</a></li>
+        <li><a href="/corporativo">Para Empresas</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/#historia">Sobre nós</a></li>
+        <li><a href="/#contato">Contato</a></li>
+        <li><a class="nav-track" href="/acompanhar-reparo">Acompanhar reparo</a></li>
+      </ul>
+      <div class="nav-ctas">
+        <a href="https://wa.me/5521960147576?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn-nav" data-orc>Orçamento grátis</a>
+      </div>
+      <button class="hamburger" id="hamburger"><i class="fa-solid fa-bars" id="menuIcon"></i></button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Início</a><span>/</span>
+      <a href="/blog">Blog</a><span>/</span>
+      iPhone Não Carrega
+    </div>
+  </div>
+
+  <section class="article-header">
+    <div class="container">
+      <span class="article-cat">Diagnóstico</span>
+      <h1>iPhone não carrega: cabo, conector ou placa?</h1>
+      <div class="article-meta">
+        <span><i class="fa-solid fa-user"></i> Vitor Hugo — Fundador & Técnico Especialista</span>
+        <span><i class="fa-regular fa-calendar"></i> Dezembro de 2026</span>
+        <span><i class="fa-regular fa-clock"></i> 7 minutos de leitura</span>
+      </div>
+    <!--ax:tldr--><div class="ax-tldr"><p class="ax-tldr-t">Resposta rápida</p><ul><li>Comece pelo simples: <strong>outro cabo e outra fonte certificados</strong>, outra tomada e um reinício forçado.</li><li>Olhe o conector com uma lanterna: fiapos e poeira no fundo da porta são causa frequente de mau contato.</li><li>Carrega sem fio, mas não no cabo? O problema costuma estar no conector ou no <strong>chip que controla a porta (Hydra)</strong>.</li><li>Não carrega de jeito nenhum nem liga? É caso de bancada — e o diagnóstico é gratuito.</li></ul><div class="ax-tldr-b"><a href="/orcamento" data-orc data-orc-prob="Não carrega" data-orc-dev="iphone" class="ax-btn ax-btn-y">Pedir orçamento</a><a href="https://wa.me/5521960147576?text=Olá!%20Meu%20iPhone%20não%20está%20carregando%20e%20gostaria%20de%20um%20diagnóstico." target="_blank" rel="noopener" class="ax-btn ax-btn-g"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div></div><!--/ax:tldr-->
+                            </div>
+    <div class="container">
+      <div class="article-hero-img">
+        <img class="ax-hero" fetchpriority="high" src="../assets/img/blog-placa-iphone-defeito.webp" alt="iPhone que não carrega em diagnóstico na bancada da iSolder" />
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="article-layout">
+      <article class="article-body">
+      <!--ax:toc--><details class="ax-toc"><summary>Neste artigo <span>6 tópicos</span></summary><ol><li><a href="#testes-em-casa">Cinco testes para fazer em casa antes de tudo</a></li><li><a href="#mensagens">O que significam as mensagens de carga</a></li><li><a href="#conector-bateria-ou-placa">Conector, bateria ou placa: como separar pelo sintoma</a></li><li><a href="#chip-hydra">O chip Hydra: quando o problema está na placa</a></li><li><a href="#diagnostico-na-bancada">Como fazemos o diagnóstico na bancada</a></li><li><a href="#o-que-evitar">O que evitar enquanto o iPhone não carrega</a></li><li><a href="#perguntas">Perguntas frequentes</a></li></ol></details><!--/ax:toc-->
+
+        <p>O iPhone parou de carregar e a primeira dúvida é sempre a mesma: <strong>é o cabo, é o conector ou é o celular?</strong> Na bancada, a resposta varia — e muitas vezes o problema é mais simples (e mais barato) do que parece. Neste guia, mostramos os testes que você pode fazer em casa, o que cada mensagem do iPhone quer dizer e como fazemos o diagnóstico quando o problema está dentro do aparelho.</p>
+
+        <h2 id="testes-em-casa">Cinco testes para fazer em casa antes de tudo</h2>
+
+        <p>São os mesmos primeiros passos que a própria Apple recomenda, na ordem em que fazem mais sentido:</p>
+
+        <ol>
+          <li><strong>Troque o cabo e a fonte.</strong> Use um cabo e um carregador certificados que funcionem em outro aparelho. Cabo com o revestimento rompido ou ponta torta não deve ser usado.</li>
+          <li><strong>Troque a tomada.</strong> Teste numa tomada de parede diferente, não em régua, porta USB de carro ou TV.</li>
+          <li><strong>Olhe o conector com uma lanterna.</strong> Fiapo de bolso e poeira se acumulam no fundo da porta e impedem o cabo de encaixar até o fim. Se o cabo “sobra” para fora ou fica frouxo, desconfie disso.</li>
+          <li><strong>Faça um reinício forçado.</strong> Pressione e solte o botão de aumentar volume, depois o de diminuir, e segure o botão lateral até aparecer a maçã. Às vezes é o sistema que travou, não a carga.</li>
+          <li><strong>Deixe na tomada por 30 minutos a 1 hora.</strong> Se a bateria descarregou por completo, o iPhone pode demorar para mostrar qualquer sinal de vida.</li>
+        </ol>
+
+        <p>Se o seu iPhone tem carregamento sem fio (do iPhone 8 em diante), vale um sexto teste: <strong>coloque-o num carregador MagSafe ou Qi</strong>. Esse resultado ajuda muito no diagnóstico, como você vai ver mais abaixo.</p>
+
+        <div class="callout">
+          <p><strong>Não use alfinete, clipe ou agulha no conector.</strong> Metal dentro da porta pode riscar os contatos ou causar curto entre eles. Se a sujeira não sai com facilidade, a limpeza segura é feita no laboratório, sob microscópio.</p>
+        </div>
+
+        <h2 id="mensagens">O que significam as mensagens de carga</h2>
+
+        <ul>
+          <li><strong>“Este acessório pode não ser compatível”</strong> — o iPhone não reconheceu o cabo. Pode ser um cabo sem certificação, sujeira nos contatos ou falha no chip que controla a porta. Se aparecer até com cabo original, é sinal para diagnóstico.</li>
+          <li><strong>“Líquido detectado no conector”</strong> — o iOS bloqueou a carga por cabo porque há umidade na porta. Veja o passo a passo em <a href="/blog/iphone-caiu-na-agua-o-que-fazer#liquido-detectado">iPhone caiu na água</a>.</li>
+          <li><strong>“Carregamento em espera”</strong> — o iPhone está quente e pausou a carga para proteger a bateria. Tire a capa, deixe esfriar fora do sol e a carga volta sozinha.</li>
+          <li><strong>Parou em 80%</strong> — quase sempre é configuração, não defeito. Em <strong>Ajustes › Bateria › Saúde e Carregamento</strong>, o Carregamento Otimizado segura a carga em 80% por um tempo; nos iPhone 15 e posteriores, também existe um limite de carga que você pode ajustar entre 80% e 100%. O calor também limita a carga acima de 80%.</li>
+        </ul>
+
+        <h2 id="conector-bateria-ou-placa">Conector, bateria ou placa: como separar pelo sintoma</h2>
+
+        <p>Nenhum sintoma sozinho fecha o diagnóstico, mas eles apontam o caminho:</p>
+
+        <ul>
+          <li><strong>Carrega só com o cabo segurado num ângulo</strong> → sujeira ou desgaste no conector. Muitas vezes resolve com limpeza; quando os contatos estão gastos, troca-se o conector.</li>
+          <li><strong>Carrega sem fio, mas não pelo cabo</strong> → a bateria e o circuito de carga estão respondendo; o problema costuma estar no conector ou no chip que controla a porta.</li>
+          <li><strong>O raio aparece, mas a porcentagem não sobe</strong> (ou sobe e cai) → pode ser fonte fraca, bateria muito gasta ou falha no controle de carga.</li>
+          <li><strong>Não carrega de jeito nenhum e não liga</strong> → bateria em descarga profunda, chip de carga ou outro componente da placa. Aqui só a bancada separa uma coisa da outra.</li>
+          <li><strong>Parou de carregar depois de molhar</strong> → oxidação no conector ou na placa. Quanto antes o diagnóstico, menor o estrago.</li>
+          <li><strong>Também não aparece no computador</strong> → reforça a suspeita no conector ou no chip da porta, que cuidam tanto da carga quanto dos dados.</li>
+        </ul>
+
+        <h2 id="chip-hydra">O chip Hydra: quando o problema está na placa</h2>
+
+        <p>Entre o conector e a bateria existe um chip que controla a porta: ele identifica o cabo, negocia com o carregador quanta energia pode passar e avisa o sistema que há uma fonte conectada. Na bancada, esse controlador é chamado de <strong>Hydra</strong> nos iPhones mais recentes (nos modelos mais antigos, o equivalente é conhecido como <strong>Tristar</strong>). É o mesmo tipo de componente que explicamos no guia do <a href="/blog/ipad-nao-liga-falha-chip-carga-hydra">iPad que não carrega</a>.</p>
+
+        <p>Quando ele falha, o iPhone deixa de reconhecer o cabo — mesmo o original — e pode mostrar a mensagem de acessório incompatível, carregar de forma intermitente ou não carregar nada. As causas mais comuns são carregadores sem certificação, umidade que chegou à placa e picos de energia.</p>
+
+        <p>A boa notícia: <strong>não é preciso trocar a placa nem o aparelho</strong>. O chip é substituído por microssoldagem, e seus dados, fotos e o Face ID continuam como estavam. Veja como funciona esse tipo de serviço em <a href="/blog/reparo-de-placa-logica-iphone-macbook-microssoldagem">reparo de placa lógica</a>.</p>
+
+        <h2 id="diagnostico-na-bancada">Como fazemos o diagnóstico na bancada</h2>
+
+        <figure class="article-img">
+          <img src="../assets/img/blog-tecnico-reparo.webp" alt="Técnico da iSolder fazendo diagnóstico de placa de iPhone no microscópio" loading="lazy" decoding="async" />
+          <figcaption>Diagnóstico de carga: medição de corrente e inspeção no microscópio antes de qualquer orçamento</figcaption>
+        </figure>
+
+        <ol>
+          <li><strong>Inspeção e limpeza do conector</strong> no microscópio, para ver sujeira, oxidação ou contatos gastos.</li>
+          <li><strong>Medição de corrente</strong> com um medidor USB: mostra se o iPhone está puxando carga, quanto e se negocia carga rápida.</li>
+          <li><strong>Teste da bateria</strong> com fonte de bancada, para separar bateria em descarga profunda de falha na placa.</li>
+          <li><strong>Medições na placa</strong>, ao redor do chip de carga e do conector, quando os testes anteriores apontam para dentro do aparelho.</li>
+        </ol>
+
+        <p>Só depois disso passamos o orçamento, explicando o que encontramos. Você decide se quer fazer o reparo.</p>
+
+        <div class="callout">
+          <p><strong>O diagnóstico é gratuito.</strong> O orçamento sai no mesmo dia e o reparo leva, em média, 1 dia — com laudo técnico e 6 meses de garantia.</p>
+        </div>
+
+        <h2 id="o-que-evitar">O que evitar enquanto o iPhone não carrega</h2>
+
+        <ul>
+          <li>Enfiar objetos de metal no conector para “limpar”.</li>
+          <li>Usar carregadores e cabos sem certificação — eles estão entre as causas de falha do chip de carga.</li>
+          <li>Deixar o iPhone dias na tomada “para ver se volta”: se a bateria está em descarga profunda, isso não resolve.</li>
+          <li>Secar o conector com secador de cabelo ou soprar com a boca: calor e umidade pioram a oxidação.</li>
+        </ul>
+
+      <!--ax:onde--><section class="ax-onde" aria-labelledby="onde-fazer"><h2 id="onde-fazer">Onde fazer esse reparo</h2><p><strong>Em Itaguaí (RJ):</strong> Rua Dr. Monteiro Mendes, 67, Sala 204, Centro — perto de quem vem de Seropédica, Mangaratiba, Angra dos Reis e de toda a Costa Verde. <strong>De qualquer lugar do Brasil:</strong> envie pelos Correios e acompanhe cada etapa pelo link do reparo.</p><ul class="ax-links"><li><a href="/iphone"><b>Reparo de iPhone</b><span>Serviços, modelos atendidos e perguntas frequentes</span></a></li><li><a href="/enviar"><b>Enviar pelos Correios</b><span>Passo a passo de embalagem e endereço</span></a></li><li><a href="/orcamento" data-orc data-orc-prob="Não carrega" data-orc-dev="iphone"><b>Orçamento rápido</b><span>Leva 30 segundos; resposta no mesmo dia</span></a></li></ul><p class="ax-fatos">Atendimento pelo WhatsApp 24 horas · Garantia de 6 meses · Pix com 5% de desconto ou até 12x no cartão · +10 mil reparos</p></section><!--/ax:onde-->
+      <!--ax:faq--><section class="ax-faq"><h2 id="perguntas">Perguntas frequentes</h2><details><summary>Por que meu iPhone não está carregando?</summary><p>As causas mais comuns são cabo ou fonte com defeito, sujeira no conector, umidade na porta, bateria em descarga profunda e falha no chip que controla a carga (Hydra). Teste outro cabo, outra fonte e outra tomada; se não resolver, o diagnóstico na bancada separa uma causa da outra.</p></details><details><summary>Por que o iPhone para de carregar em 80%?</summary><p>Na maioria das vezes é configuração: o Carregamento Otimizado segura a carga em 80% por um tempo e, nos iPhone 15 e posteriores, existe um limite de carga ajustável entre 80% e 100%, em Ajustes › Bateria › Saúde e Carregamento. Quando o iPhone está quente, o sistema também limita a carga acima de 80%.</p></details><details><summary>O que significa “Este acessório pode não ser compatível”?</summary><p>Que o iPhone não reconheceu o cabo. Pode ser um cabo sem certificação, sujeira nos contatos ou falha no chip que controla a porta. Se a mensagem aparece até com cabo original, vale um diagnóstico.</p></details><details><summary>Posso limpar o conector do iPhone em casa?</summary><p>Com cuidado: desligue o iPhone, ilumine a porta com uma lanterna e nunca use alfinete, clipe ou outro objeto de metal, que pode riscar os contatos ou causar curto. Se a sujeira estiver compactada no fundo, a limpeza segura é feita no laboratório, sob microscópio.</p></details><details><summary>Trocar o conector ou o chip de carga apaga meus dados?</summary><p>Não. O reparo é feito no conector ou na placa por microssoldagem, sem mexer no armazenamento. Fotos, apps e Face ID continuam como estavam.</p></details><details><summary>Não moro em Itaguaí. Posso enviar o iPhone?</summary><p>Pode. Recebemos aparelhos de todo o Brasil pelos Correios. Na página Enviar seu aparelho está o passo a passo de embalagem e o endereço; você acompanha cada etapa pelo link do reparo.</p></details></section><!--/ax:faq-->
+      <!--ax:rel--><section class="ax-rel"><h2 id="leia-tambem">Leia também</h2><ul class="ax-rel-list"><li><a href="/blog/ipad-nao-liga-falha-chip-carga-hydra"><img src="../assets/img/blog-ipad-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPad não liga nem carrega: chip Hydra</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/troca-de-bateria-iphone-quando-trocar-e-como-funciona"><img src="../assets/img/blog-bateria-aberta-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>Troca de bateria do iPhone: quando trocar</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/iphone-caiu-na-agua-o-que-fazer"><img src="../assets/img/blog-molhado-aberto-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPhone caiu na água: o que fazer agora</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li></ul></section><!--/ax:rel-->
+    </article>
+
+      <aside class="article-sidebar">
+        <div class="sidebar-card">
+          <h5>Seu iPhone não carrega?</h5>
+          <p>Diagnóstico gratuito. Laudo técnico incluso. 6 meses de garantia no reparo.</p>
+          <a href="https://wa.me/5521960147576?text=Olá!%20Li%20o%20artigo%20sobre%20iPhone%20que%20não%20carrega%20e%20gostaria%20de%20um%20diagnóstico." target="_blank" rel="noopener" class="sidebar-wa">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar diagnóstico
+          </a>
+        </div>
+        <div class="sidebar-card">
+          <h5>Leia também</h5>
+          <ul class="ax-rel-list ax-rel-side"><li><a href="/blog/ipad-nao-liga-falha-chip-carga-hydra"><img src="../assets/img/blog-ipad-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPad não liga nem carrega: chip Hydra</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/troca-de-bateria-iphone-quando-trocar-e-como-funciona"><img src="../assets/img/blog-bateria-aberta-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>Troca de bateria do iPhone: quando trocar</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li><li><a href="/blog/iphone-caiu-na-agua-o-que-fazer"><img src="../assets/img/blog-molhado-aberto-mini.webp" alt="" width="56" height="56" loading="lazy" decoding="async" /><span>iPhone caiu na água: o que fazer agora</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="cta-banner">
+      <div class="cta-banner-text">
+        <h3>iPhone sem carga?<br /><em>Diagnóstico gratuito.</em></h3>
+        <p>Identificamos o problema antes de cobrar qualquer valor. Reparo de placa com laudo técnico e 6 meses de garantia.</p>
+      </div>
+      <a href="https://wa.me/5521960147576?text=Olá!%20Meu%20iPhone%20não%20está%20carregando%20e%20gostaria%20de%20um%20diagnóstico." target="_blank" rel="noopener" class="cta-banner-btn">
+        <i class="fa-brands fa-whatsapp"></i> Falar pelo WhatsApp agora
+      </a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="logo">
+          <img src="../assets/img/logo-full.png" alt="Vitor iSolder" class="logo-img logo-img-footer" />
+        </a>
+        <p>Assistência especializada Apple em Itaguaí, RJ. Reparo de placa lógica, laudos técnicos e atendimento transparente desde 2020.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/vitor.isolder" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://youtube.com/@vitor.isolder" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://tiktok.com/@vitorisolder" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://maps.app.goo.gl/zm5rNsxPpcUqcPT39" target="_blank" rel="noopener" aria-label="Google Maps"><i class="fa-brands fa-google"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h6>Serviços</h6>
+        <ul>
+          <li><a href="/#reparo-placa">Reparo de Placa</a></li>
+          <li><a href="/#reparos">Troca de Tela</a></li>
+          <li><a href="/#reparos">Troca de Bateria</a></li>
+          <li><a href="/#reparos">Face ID</a></li>
+          <li><a href="/#reparos">Recuperação de dados</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h6>Navegação</h6>
+        <ul><li><a href="/orcamento">Orçamento rápido</a></li><li><a href="/enviar">Enviar seu aparelho</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/#historia">Nossa história</a></li>
+          <li><a href="/#porque">Por que a iSolder</a></li>
+          <li><a href="/#avaliacoes">Avaliações</a></li>
+          <li><a href="/#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h6>Parcerias</h6>
+        <ul>
+          <li><a href="/corporativo">Seja um Lojista Parceiro</a></li>
+          <li><a href="/corporativo">Soluções para Empresas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Vitor iSolder · Itaguaí, RJ · CNPJ 41.632.649/0001-02</p>
+        <p>Empresa independente, sem vínculo com a Apple Inc.</p>
+      </div>
+      <div class="container footer-legal"><span class="fl-links"><a href="/politica-de-privacidade">Política de Privacidade</a>
+        <a href="/termos-de-uso">Termos de Uso</a></span><span class="foot-pay"><span class="fp-t">Pagamento</span><span><i class="fa-brands fa-pix"></i>Pix 5% off</span><span><i class="fa-solid fa-credit-card"></i>Crédito em até 12x</span><span><i class="fa-regular fa-credit-card"></i>Débito</span><span><i class="fa-solid fa-money-bill-wave"></i>Dinheiro</span></span></div>
+    </div>
+  </footer>
+
+<!--ax:bar--><div class="ax-bar"><a href="/orcamento" data-orc data-orc-prob="Não carrega" data-orc-dev="iphone" class="ax-btn ax-btn-y">Pedir orçamento</a><a href="https://wa.me/5521960147576?text=Olá!%20Meu%20iPhone%20não%20está%20carregando%20e%20gostaria%20de%20um%20diagnóstico." target="_blank" rel="noopener" class="ax-btn ax-btn-g" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div><!--/ax:bar-->
+  <div class="wa-wrap" id="waWrap">
+    <div class="wa-menu" id="waMenu">
+      <a href="https://wa.me/5521988476695?text=Olá!%20Somos%20lojistas." target="_blank" rel="noopener" class="wa-opt">
+        <span>Lojistas & PJ</span><div class="wa-sm-btn"><i class="fa-brands fa-whatsapp"></i></div>
+      </a>
+      <a href="https://wa.me/5521960147576?text=Olá!%20Gostaria%20de%20um%20orçamento." target="_blank" rel="noopener" class="wa-opt">
+        <span>Cliente Final</span><div class="wa-sm-btn"><i class="fa-brands fa-whatsapp"></i></div>
+      </a>
+    </div>
+    <button class="wa-btn" id="waBtn">
+      <i class="fa-brands fa-whatsapp" id="waIco"></i>
+      <i class="fa-solid fa-xmark" id="waX" style="display:none"></i>
+    </button>
+  </div>
+
+  <script src="../assets/js/main.js?v=5"></script>
+  <script src="../assets/js/glass.js?v=1" defer></script>
+  <script src="../assets/js/orcamento.js?v=7" defer></script>
+</body>
+</html>

@@ -12,6 +12,8 @@ GRUPOS = [
  ('iPhone', [
   ('iphone-caiu-na-agua-o-que-fazer', 'iPhone caiu na água: o que fazer agora',
    'Os primeiros passos, o alerta de líquido no conector e por que não usar arroz.', 'blog-molhado-aberto.jpg', 8, 'Emergência'),
+  ('iphone-nao-carrega-o-que-fazer', 'iPhone não carrega: cabo, conector ou placa?',
+   'Testes para fazer em casa, o que cada mensagem de carga significa e o chip Hydra.', 'blog-placa-iphone-defeito.jpg', 7, None),
   ('troca-de-bateria-iphone-quando-trocar-e-como-funciona', 'Troca de bateria do iPhone: quando trocar e como funciona',
    'Saúde da bateria, sinais de troca e os planos Fix, Premium e Select.', 'blog-bateria-aberta.jpg', 9, None),
   ('troca-de-vidro-iphone-preserva-tela-original', 'Troca de vidro do iPhone sem trocar a tela',
