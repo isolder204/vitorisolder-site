@@ -76,6 +76,7 @@
     .passos i{height:3px;border-radius:2px;background:rgba(255,255,255,.28);overflow:hidden}
     .passos i::after{content:"";display:block;height:100%;border-radius:2px;background:var(--r-y);transform:scaleX(var(--p,0));transform-origin:left}
     .foto{position:relative;height:118vw;max-height:560px;overflow:hidden}
+    .foto picture{display:contents}
     .foto img{width:100%;height:100%;object-fit:cover;display:block}
     .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--r-ink-0),transparent 20%,transparent 42%,rgba(14,16,20,.86) 76%,var(--r-ink-0))}
     .foto p{position:absolute;z-index:1;left:24px;right:24px;bottom:28px;font-size:30px;line-height:1.1;font-weight:600;letter-spacing:-.03em;text-wrap:balance}
@@ -104,10 +105,45 @@
     .bar.up{transform:none;visibility:visible}
     .bar a{max-width:390px;min-height:60px;margin:0 auto;pointer-events:auto}
 
+    /* iPad em pé */
+    @media (min-width:600px){
+      main{max-width:none}
+      .inicio,.caso,footer{max-width:540px;margin-left:auto;margin-right:auto}
+      .vidro{height:250px}.v{width:172px;height:144px}.luz{width:420px;height:420px;margin:-210px}
+      h1{font-size:29px}
+      .redes{gap:12px;margin-top:10px}.redes .i{width:25px;height:25px}
+      .wa{gap:14px;margin-top:22px}.wa a{min-height:80px;padding:12px 24px;font-size:20px}
+      .grade{gap:14px}.grade a{min-height:116px;padding:18px 20px;font-size:18px}.grade b{font-size:23px}.grade b i{font-size:18px}.grade small{font-size:14.5px}
+      .desce{font-size:17px}
+      .preso .passos,.foto p{left:max(20px,50vw - 270px);right:max(20px,50vw - 270px)}
+      .foto p{font-size:42px}.foto small{font-size:19px}
+      .foto{height:560px}
+      h2{font-size:38px}.caso>p{font-size:18px}.outro{min-height:68px;padding:12px 20px;font-size:18px}
+      .bar a{max-width:540px}
+    }
+    /* computador e iPad deitado: marca de um lado, botões do outro */
+    @media (min-width:900px){
+      .inicio,.caso,footer{max-width:1040px}
+      .inicio{display:grid;grid-template-columns:1fr 460px;grid-template-areas:"topo wa" "topo grade" "desce desce";column-gap:72px;align-content:center}
+      .topo{grid-area:topo;align-self:center}.inicio .wa{grid-area:wa;margin-top:0}.inicio .grade{grid-area:grade;margin-top:26px}.desce{grid-area:desce;margin-top:34px}
+      .vidro{height:300px;margin:0}.v{width:216px;height:181px}.luz{width:520px;height:520px;margin:-260px}
+      h1{font-size:30px}
+      .wa a{min-height:76px}.grade a{min-height:108px}
+      .foto::after{background:linear-gradient(var(--r-ink-0),transparent 18%,transparent 70%,var(--r-ink-0)),linear-gradient(90deg,rgba(14,16,20,.9),rgba(14,16,20,.55) 42%,transparent 72%)}
+      .preso .passos{top:28px;left:max(20px,50vw - 520px);right:max(20px,50vw - 520px)}
+      .foto p,.preso .foto p{left:max(20px,50vw - 520px);right:auto;max-width:540px;bottom:20vh;font-size:54px;line-height:1.05}
+      .foto small{margin-top:16px;font-size:20px}
+      .caso .grade{grid-template-columns:repeat(4,1fr)}
+      .bar{left:auto;right:max(20px,50vw - 520px);padding:0 0 24px;background:none}
+      .bar a{width:380px;box-shadow:0 14px 34px -8px #000}
+    }
+    @media (min-width:900px) and (max-height:700px){.vidro{height:230px}.v{width:170px;height:142px}.foto p,.preso .foto p{font-size:44px}}
+    @media (hover:hover){.b{transition:transform .18s cubic-bezier(.2,.8,.2,1),background-color .2s}.b:not(.um):hover{background:#2D323D}}
+
     @keyframes reflexo{from{transform:translateX(-110%)}20%,to{transform:translateX(360%)}}
     @keyframes pulse{from{opacity:.7}to{transform:scale(2.8);opacity:0}}
     @keyframes desce{50%{transform:translateY(5px)}}
-    @media (max-height:700px){.vidro{height:124px}.v{width:100px;height:84px}.redes{margin-top:2px}.wa{margin-top:8px;gap:10px}.wa a{min-height:62px}.grade{gap:10px}.inicio .grade{margin-top:20px}.inicio .grade a{min-height:86px;padding:12px 14px;gap:8px}.desce{min-height:52px;margin-top:4px}}
+    @media (max-height:700px) and (max-width:599px){.vidro{height:124px}.v{width:100px;height:84px}.redes{margin-top:2px}.wa{margin-top:8px;gap:10px}.wa a{min-height:62px}.grade{gap:10px}.inicio .grade{margin-top:20px}.inicio .grade a{min-height:86px;padding:12px 14px;gap:8px}.desce{min-height:52px;margin-top:4px}}
     @media (min-width:351px){.grade{grid-auto-rows:1fr}}
     @media (max-width:350px){.grade b{gap:5px}.grade b i{font-size:13px;letter-spacing:0}.vidro{height:98px}.v{width:80px;height:67px}h1{font-size:18.5px}.redes a{height:40px}.wa a,.bar a{font-size:15px;gap:9px;padding:8px 13px;min-height:56px}.wa .i,.bar .i{width:24px}.on{font-size:13px;gap:6px}.grade a{font-size:15px}.inicio .grade a{min-height:70px;font-size:14.5px;padding:10px 12px}.inicio .grade{margin-top:16px}.desce{font-size:14px;min-height:44px}}
     @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.g:active{transform:none}}
@@ -141,26 +177,26 @@
     </header>
 
     <div class="wa">
-      <a class="b um g" data-id="whatsapp_principal" data-msg="Gostaria de um orçamento." href="https://wa.me/5521960147576?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento."><svg class="i f" aria-hidden="true"><use href="#wa"/></svg><span>Fale com um consultor</span><span class="on"><i class="dot"></i>24h</span></a>
-      <a class="b g" data-id="whatsapp_b2b" data-tel="5521988476695" data-msg="Somos lojistas e gostaríamos de falar sobre parceria." href="https://wa.me/5521988476695?text=Ol%C3%A1!%20Somos%20lojistas%20e%20gostar%C3%ADamos%20de%20falar%20sobre%20parceria."><svg class="i f" aria-hidden="true"><use href="#wa2"/></svg><span>Atendimento para lojistas</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
+      <a class="b um g" data-id="whatsapp_consultor" data-msg="Gostaria de um orçamento." href="https://wa.me/5521960147576?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento."><svg class="i f" aria-hidden="true"><use href="#wa"/></svg><span>Fale com um consultor</span><span class="on"><i class="dot"></i>24h</span></a>
+      <a class="b g" data-id="whatsapp_lojistas" data-tel="5521988476695" data-msg="Somos lojistas e gostaríamos de falar sobre parceria." href="https://wa.me/5521988476695?text=Ol%C3%A1!%20Somos%20lojistas%20e%20gostar%C3%ADamos%20de%20falar%20sobre%20parceria."><svg class="i f" aria-hidden="true"><use href="#wa2"/></svg><span>Atendimento para lojistas</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
     </div>
 
     <nav class="grade" aria-label="Mais opções">
       <a class="b g" data-id="como_chegar" href="https://maps.app.goo.gl/zm5rNsxPpcUqcPT39"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c5-6 7-9 7-12a7 7 0 0 0-14 0c0 3 2 6 7 12z"/><circle cx="12" cy="10" r="2.500"/></svg>Como chegar</a>
-      <a class="b g" data-id="google_avaliacoes" href="https://maps.app.goo.gl/zm5rNsxPpcUqcPT39"><b>4,9<i aria-hidden="true">★★★★★</i></b><span>185 avaliações<small>no Google</small></span></a>
-      <a class="b g" data-id="correios" href="/enviar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg>Enviar aparelho</a>
-      <a class="b g" data-id="site" href="/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>Nosso site</a>
+      <a class="b g" data-id="avaliacoes_google" href="https://maps.app.goo.gl/zm5rNsxPpcUqcPT39"><b>4,9<i aria-hidden="true">★★★★★</i></b><span>187 avaliações<small>no Google</small></span></a>
+      <a class="b g" data-id="enviar_aparelho" href="/enviar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg>Enviar aparelho</a>
+      <a class="b g" data-id="nosso_site" href="/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>Nosso site</a>
     </nav>
 
-    <a class="desce" data-id="rolar" href="#dentro">Você sabe quem abre o seu aparelho?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a>
+    <a class="desce" data-id="ver_laboratorio" href="#dentro">Você sabe quem abre o seu aparelho?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a>
     </section>
 
     <section class="mergulho" id="dentro" aria-label="Por dentro do laboratório">
       <div class="palco">
         <div class="passos" aria-hidden="true"><i></i><i></i><i></i></div>
-        <div class="foto on"><img src="/assets/img/links-laboratorio.webp" width="792" height="1100" loading="lazy" alt="Técnicos trabalhando no laboratório da iSolder" /><p>Aqui, você sabe.<small>Este é o nosso laboratório, em Itaguaí.</small></p></div>
-        <div class="foto"><img src="/assets/img/links-microscopio.webp" width="792" height="1100" loading="lazy" alt="Técnico analisando uma placa no microscópio" /><p>“Não tem conserto”? A gente olha mais de perto.</p></div>
-        <div class="foto"><img src="/assets/img/links-placa.webp" width="792" height="1100" loading="lazy" alt="Placa de um iPhone aberto na bancada" /><p>É aqui que moram suas fotos e conversas.<small>Mais de 10 mil reparos, com 6 meses de garantia.</small></p></div>
+        <div class="foto on"><picture><source media="(min-width:900px) and (orientation:landscape)" srcset="/assets/img/links-laboratorio-g.webp" /><img src="/assets/img/links-laboratorio.webp" width="792" height="1100" loading="lazy" alt="Técnicos trabalhando no laboratório da iSolder" /></picture><p>Aqui, você sabe.<small>Este é o nosso laboratório, em Itaguaí.</small></p></div>
+        <div class="foto"><picture><source media="(min-width:900px) and (orientation:landscape)" srcset="/assets/img/blog-tecnico-trabalhando.webp" /><img src="/assets/img/links-microscopio.webp" width="792" height="1100" loading="lazy" alt="Técnico analisando uma placa no microscópio" /></picture><p>“Não tem conserto”? A gente olha mais de perto.</p></div>
+        <div class="foto"><picture><source media="(min-width:900px) and (orientation:landscape)" srcset="/assets/img/blog-placa-em-maos.webp" /><img src="/assets/img/links-placa.webp" width="792" height="1100" loading="lazy" alt="Placa de um iPhone aberto na bancada" /></picture><p>É aqui que moram suas fotos e conversas.<small>Mais de 10 mil reparos, com 6 meses de garantia.</small></p></div>
       </div>
     </section>
 
@@ -168,19 +204,19 @@
       <h2>E o seu, o que aconteceu?</h2>
       <p>Toque e conte para a gente no WhatsApp.</p>
       <div class="grade">
-        <a class="b g" data-id="chip_tela" data-msg="Meu aparelho está com a tela quebrada." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Meu%20aparelho%20est%C3%A1%20com%20a%20tela%20quebrada."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="m9 6 3 4-2 2 4 4"/></svg>Tela quebrada</a>
-        <a class="b g" data-id="chip_bateria" data-msg="Meu aparelho está com problema na bateria." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Meu%20aparelho%20est%C3%A1%20com%20problema%20na%20bateria."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="17" height="10" rx="2.5"/><path d="M22 11v2M6 10.5v3"/></svg>Bateria ruim</a>
-        <a class="b g" data-id="chip_nao_liga" data-msg="Meu aparelho não liga." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Meu%20aparelho%20n%C3%A3o%20liga."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M7 6a8 8 0 1 0 10 0"/></svg>Não liga</a>
-        <a class="b g" data-id="chip_molhou" data-msg="Meu aparelho molhou." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Meu%20aparelho%20molhou."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c4 5 6 8 6 11.5a6 6 0 0 1-12 0C6 11 8 8 12 3z"/></svg>Molhou</a>
+        <a class="b g" data-id="defeito_tela" data-msg="Meu aparelho está com a tela quebrada." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Meu%20aparelho%20est%C3%A1%20com%20a%20tela%20quebrada."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="m9 6 3 4-2 2 4 4"/></svg>Tela quebrada</a>
+        <a class="b g" data-id="defeito_bateria" data-msg="Meu aparelho está com problema na bateria." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Meu%20aparelho%20est%C3%A1%20com%20problema%20na%20bateria."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="17" height="10" rx="2.5"/><path d="M22 11v2M6 10.5v3"/></svg>Bateria ruim</a>
+        <a class="b g" data-id="defeito_nao_liga" data-msg="Meu aparelho não liga." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Meu%20aparelho%20n%C3%A3o%20liga."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M7 6a8 8 0 1 0 10 0"/></svg>Não liga</a>
+        <a class="b g" data-id="defeito_molhou" data-msg="Meu aparelho molhou." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20Meu%20aparelho%20molhou."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c4 5 6 8 6 11.5a6 6 0 0 1-12 0C6 11 8 8 12 3z"/></svg>Molhou</a>
       </div>
-      <a class="b g outro" data-id="chip_outro" data-msg="Não encontrei meu defeito na lista. Preciso de ajuda para descobrir o que é." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20N%C3%A3o%20encontrei%20meu%20defeito%20na%20lista.%20Preciso%20de%20ajuda%20para%20descobrir%20o%20que%20%C3%A9.">Não achei meu defeito<svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
+      <a class="b g outro" data-id="defeito_outro" data-msg="Não encontrei meu defeito na lista. Preciso de ajuda para descobrir o que é." href="https://wa.me/5521960147576?text=Ol%C3%A1%21%20N%C3%A3o%20encontrei%20meu%20defeito%20na%20lista.%20Preciso%20de%20ajuda%20para%20descobrir%20o%20que%20%C3%A9.">Não achei meu defeito<svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
     </section>
 
     <footer>
       <nav class="soc" aria-label="Redes sociais">
-      <a class="b g" data-id="instagram" aria-label="Instagram" href="https://instagram.com/vitor.isolder"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01" stroke-width="2.500"/></svg></a>
-      <a class="b g" data-id="tiktok" aria-label="TikTok" href="https://tiktok.com/@vitorisolder"><svg class="i f" viewBox="0 0 24 24" style="width:20px" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
-      <a class="b g" data-id="youtube" aria-label="YouTube" href="https://youtube.com/@vitor.isolder"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a>
+      <a class="b g" data-id="instagram_rodape" aria-label="Instagram" href="https://instagram.com/vitor.isolder"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01" stroke-width="2.500"/></svg></a>
+      <a class="b g" data-id="tiktok_rodape" aria-label="TikTok" href="https://tiktok.com/@vitorisolder"><svg class="i f" viewBox="0 0 24 24" style="width:20px" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+      <a class="b g" data-id="youtube_rodape" aria-label="YouTube" href="https://youtube.com/@vitor.isolder"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a>
     </nav>
       Rua Dr. Monteiro Mendes, 67, Sala 204<br />Centro, Itaguaí, RJ
     </footer>
@@ -190,6 +226,6 @@
     <a class="b um g" data-id="whatsapp_barra" data-msg="Gostaria de um orçamento." href="https://wa.me/5521960147576?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento."><svg class="i f" aria-hidden="true"><use href="#wa"/></svg>Fale com um consultor<span class="on"><i class="dot"></i>24h</span></a>
   </div>
 
-  <script src="/assets/js/links.js?v=1" defer></script>
+  <script src="/assets/js/links.js?v=2" defer></script>
 </body>
 </html>

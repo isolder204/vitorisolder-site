@@ -13,7 +13,7 @@ Fatos principais:
 - Sistema próprio YellowOS, desenvolvido pela iSolder: pelo link do reparo (enviado pelo WhatsApp) o cliente acompanha as etapas em tempo real (recebido, orçamento, aguardando reparo, em reparo, pronto, entregue), vê o diagnóstico do técnico, aprova ou recusa o orçamento, escolhe planos de reparo, paga com Pix e consulta a garantia. Detalhes: https://vitorisolder.com/acompanhar-reparo
 - Formas de pagamento: Pix (5% de desconto), cartão de crédito em até 12x, cartão de débito e dinheiro.
 - Garantia de 6 meses em todos os reparos, com laudo técnico.
-- Mais de 10 mil aparelhos reparados, nota 4,9 no Google (185 avaliações) e nenhuma reclamação no Reclame Aqui.
+- Mais de 10 mil aparelhos reparados, nota 4,9 no Google (187 avaliações) e nenhuma reclamação no Reclame Aqui.
 - Técnicos certificados em hardware Apple. Empresa independente, sem vínculo com a Apple Inc.
 
 ## Reparos por aparelho

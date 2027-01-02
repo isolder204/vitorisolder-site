@@ -20,7 +20,8 @@
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
-  window.gtag('config', 'G-JFD0B4B629', { src });
+  // A rede aparece pronta nos relatórios de aquisição do GA4, sem cadastrar nada.
+  window.gtag('config', 'G-JFD0B4B629', Object.assign({ src }, rede && { campaign_source: rede.toLowerCase(), campaign_medium: 'social', campaign_name: 'link_da_bio' }));
   function loadGA() {
     if (location.hostname === 'localhost') return; // preview não suja as métricas
     const s = document.createElement('script');
@@ -29,7 +30,11 @@
     document.head.appendChild(s);
   }
   if (document.readyState === 'complete') loadGA(); else window.addEventListener('load', loadGA);
-  function track(link_id) { window.gtag('event', 'link_click', { link_id, src }); }
+  // link_click soma todos os toques; botao_<nome> conta cada botão na lista de eventos.
+  function track(link_id) {
+    window.gtag('event', 'link_click', { link_id, src });
+    window.gtag('event', 'botao_' + link_id, { src });
+  }
 
   document.querySelectorAll('[data-msg]').forEach(a => {
     const t = ['Olá!', rede && `Vim pelo ${rede}.`, a.dataset.msg].filter(Boolean).join(' ');
@@ -58,7 +63,7 @@
 
   /* ---------- Rolagem ---------- */
   const mg = document.getElementById('dentro'), fotos = [...mg.querySelectorAll('.foto')], passos = [...mg.querySelectorAll('.passos i')], bar = document.getElementById('bar');
-  const principal = document.querySelector('[data-id="whatsapp_principal"]');
+  const principal = document.querySelector('[data-id="whatsapp_consultor"]');
   const semMov = matchMedia('(prefers-reduced-motion:reduce)').matches;
   if (!semMov) mg.classList.add('preso');
   const vistas = new Set();
@@ -88,7 +93,8 @@
   if (!c || !f) return;
   const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const V = [['#FFFFFF', 'M618 703H795L1125 1264H948z'], ['#EEF0F5', 'M1125 907H1511L1130 1552 1043 1410 1229.5 1088z'], ['#F9B233', 'M1456 703H1632L1567 819H1395z']].map(([cor, d]) => [cor, new Path2D(d)]);
-  const R = 30, TAU = Math.PI * 2;
+  let R = 30; // largura da solda, acompanha o tamanho do logo
+  const TAU = Math.PI * 2;
   const TRACO = [[640, 720], [1037, 1264], [1130, 1480], [1310, 1040], [1520, 760]]; // caminho da solda sobre o V
   let W = 0, H = 0, dpr = 1, k = 1, lx = 0, ly = 0, pts = [], quadro = 0, antes = 0, espera = 0;
   let solda = null, fim = null, pronto = false, semente = 7;
@@ -107,7 +113,7 @@
     c.globalAlpha = 1;
     c.fillStyle = '#0E1014'; c.fillRect(0, 0, W, H);
     const b = box.getBoundingClientRect(), l = logo.getBoundingClientRect();
-    k = l.width / 1014; lx = l.left - b.left; ly = l.top - b.top;
+    k = l.width / 1014; R = Math.max(30, l.width * .24); lx = l.left - b.left; ly = l.top - b.top;
     const desenhaV = () => { c.translate(lx, ly); c.scale(k, k); c.translate(-618, -703); V.forEach(([cor, p]) => { c.fillStyle = cor; c.fill(p); }); };
 
     // Malha de cacos: raios irregulares x anéis irregulares a partir do impacto.
